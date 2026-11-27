@@ -1,7 +1,177 @@
 {
- "updated": "2026-11-20",
+ "updated": "2026-11-27",
  "rule": "收录标准：真火 + 有大量模仿 / 二创 + 能迁移到社交、创作、直播产品；每条有可播放的代表视频、平台数字和二创证据，走红在约 6 周内",
  "items": [
+  {
+   "k": "wish",
+   "n": "「I wish for…」Willow 愿望梗",
+   "p": [
+    "TikTok"
+   ],
+   "what": "对口型 Willow Smith《Wait a Minute!》里的「I wish for…」，手里拿着一个小物件，一打响指或做一个动作，愿望以出人意料或讽刺的方式实现",
+   "why": "「许愿 + 反转揭晓」结构清楚，物件和愿望都能换。Virlo 统计本周 192 位创作者（本周新上榜），总播放约 7,665 万。已核实最高播放是 11-23 @themichaelbarrymore 到 11-27 的 2,120 万播放、140 万分享；11-21～23 还有多条不同账号过 250 万",
+   "pm": "许愿和揭晓可以做成两段式模板，适合节日许愿、角色扮演和直播间的「许一个愿」玩法",
+   "kx": "「许愿 + 反转揭晓」模板：用户填一句愿望、选一个小道具，在打响指的拍点切到揭晓结果；也可做成直播间许愿礼物特效",
+   "hot": "音频和格式更早就有；本周 11-21 起集中爆量，11-23 最高一条到 11-27 已有 2,120 万播放",
+   "hs": "2026-11-21",
+   "sd": "2026-11-23",
+   "src": "https://virlo.ai/trends",
+   "m": {
+    "t": "tt",
+    "id": "7711028132249128214",
+    "o": "https://www.tiktok.com/@themichaelbarrymore/video/7711028132249128214",
+    "label": "最高播放"
+   },
+   "st": {
+    "pl": 21200000,
+    "lk": 3400000,
+    "sh": 1400000,
+    "cm": 16800,
+    "plat": "TikTok",
+    "rd": "2026-11-27",
+    "u": "https://www.tiktok.com/@themichaelbarrymore/video/7711028132249128214"
+   },
+   "rx": [
+    [
+     "本周 192 位创作者发布（本周新上榜），总播放约 7,665 万",
+     "https://virlo.ai/trends",
+     "第三方 Virlo 11-27 读数（asOf 18:07 UTC+8）；Virlo 记最早见于 10-04，本周才进入榜首"
+    ],
+    [
+     "11-21 跟拍",
+     "https://www.tiktok.com/@brryken/video/7710494101661060366",
+     "@brryken · 590 万 播放 · 11-21"
+    ],
+    [
+     "11-23 跟拍",
+     "https://www.tiktok.com/@cscottcaplot/video/7711158234077203726",
+     "@cscottcaplot · 570 万 播放 · 11-23"
+    ],
+    [
+     "11-23 跟拍",
+     "https://www.tiktok.com/@johnmaze2/video/7711183005930343694",
+     "@johnmaze2 · 390 万 播放 · 11-23"
+    ],
+    [
+     "11-22 跟拍",
+     "https://www.tiktok.com/@juju2oc/video/7710719893586431246",
+     "@juju2oc · 250 万 播放 · 11-22"
+    ]
+   ],
+   "thumb": "assets/live/wish.webp"
+  },
+  {
+   "k": "boomclap",
+   "n": "「Boom Clap」礼花卡点",
+   "p": [
+    "TikTok",
+    "Instagram"
+   ],
+   "what": "对口型唱 Charli XCX《Boom Clap》副歌，在「boom」那一拍由镜头外的人打出礼花筒或拉炮；很多人会再发一条花絮 / 失败重拍",
+   "why": "门槛就是对准一个拍点，礼花一炸就能循环。@sayka_chu 11-18 一条到 11-27 已有 6,230 万播放、540 万赞；11-20 到 11-25 还有至少 5 条不同账号过 1,400 万。Virlo 统计本周 188 位创作者、比上周 157 位 +20%，总播放约 7.24 亿",
+   "pm": "「对口型 + 在固定拍点触发特效」适合做成庆祝、开播或过节点的一键礼花，花絮 / 失败版降低拍摄压力",
+   "kx": "「卡点礼花」模板：固定音频，在 boom 那一拍自动叠礼花或引导身边的人打出拉炮；再提供「成功一条 + 失败花絮」的双段发布",
+   "hot": "2026-11 月中起；已核实最高播放是 11-18 @sayka_chu 到 11-27 的 6,230 万，11-22～25 仍有多条过 1,400 万",
+   "hs": "2026-11-18",
+   "sd": "2026-11-18",
+   "src": "https://virlo.ai/trends/boom-clap-confetti-pop",
+   "m": {
+    "t": "tt",
+    "id": "7709178793071496454",
+    "o": "https://www.tiktok.com/@sayka_chu/video/7709178793071496454",
+    "label": "最高播放"
+   },
+   "st": {
+    "pl": 62300000,
+    "lk": 5400000,
+    "sh": 58300,
+    "cm": 6988,
+    "plat": "TikTok",
+    "rd": "2026-11-27",
+    "u": "https://www.tiktok.com/@sayka_chu/video/7709178793071496454"
+   },
+   "rx": [
+    [
+     "本周 188 位创作者发布，比上周 157 位 +20%，总播放约 7.24 亿",
+     "https://virlo.ai/trends/boom-clap-confetti-pop",
+     "第三方 Virlo 11-27 读数（asOf 18:07 UTC+8）"
+    ],
+    [
+     "11-22 跟拍",
+     "https://www.tiktok.com/@satyasalsabila/video/7710892722244062482",
+     "@satyasalsabila · 2260 万 播放 · 11-22"
+    ],
+    [
+     "11-20 跟拍",
+     "https://www.tiktok.com/@zhcyt/video/7710056183213690142",
+     "@zhcyt · 1620 万 播放 · 11-20"
+    ],
+    [
+     "11-25 花絮版",
+     "https://www.tiktok.com/@jacopoaquila_/video/7711854181207903521",
+     "@jacopoaquila_ · 1570 万 播放 · 11-25"
+    ],
+    [
+     "11-23 花絮版",
+     "https://www.tiktok.com/@ossymarwah/video/7711050762901654804",
+     "@ossymarwah · 1440 万 播放 · 11-23"
+    ]
+   ],
+   "thumb": "assets/live/boomclap.webp"
+  },
+  {
+   "k": "huss",
+   "n": "「Huss Huss Huss」In This Town",
+   "p": [
+    "TikTok"
+   ],
+   "what": "对口型一段 Roblox 角色的口播：这个镇上别人都出去玩，只有我留下练本事，中间反复切入运球和「Huss, huss, huss」的喘息；也有人拿去配狗、篮球或任何埋头干活的画面",
+   "why": "从「While they're out partying」派生出的独立音频，口播结构更完整、更好跟读。原作 @larpniverse 11-17 一条到 11-27 已有 5,180 万播放、180 万分享（一周 3,080 万→5,180 万）。Virlo 统计本周 282 位创作者、比上周 175 位 +61%。Know Your Meme 11-19 收录",
+   "pm": "「别人去玩、我在练」是可换技能的自夸 / 自嘲槽，音频中间的 HUSS 卡点让宠物和运动画面也很好套",
+   "kx": "「别人去玩、我在练」口播模板：固定 Huss 音频，用户只换自己正在练的技能或宠物画面；也可做直播间练功 / 上班切场的音效表情",
+   "hot": "Virlo 记 11-13 起出现；代表视频 @larpniverse 11-17 发布，11-20 读 3,080 万，11-27 已到 5,180 万",
+   "hs": "2026-11-17",
+   "sd": "2026-11-17",
+   "src": "https://knowyourmeme.com/memes/huss-huss-huss-in-this-town-everybody-goes-out-partying-except-me",
+   "m": {
+    "t": "tt",
+    "id": "7709154079179558175",
+    "o": "https://www.tiktok.com/@larpniverse/video/7709154079179558175",
+    "label": "Roblox 原作"
+   },
+   "st": {
+    "pl": 51800000,
+    "lk": 9000000,
+    "sh": 1800000,
+    "cm": 177800,
+    "plat": "TikTok",
+    "rd": "2026-11-27",
+    "u": "https://www.tiktok.com/@larpniverse/video/7709154079179558175"
+   },
+   "rx": [
+    [
+     "本周 282 位创作者发布，比上周 175 位 +61%",
+     "https://virlo.ai/trends",
+     "第三方 Virlo 11-27 读数（asOf 18:07 UTC+8）"
+    ],
+    [
+     "11-20 跟拍",
+     "https://www.tiktok.com/@balleronibolonga/video/7710122362405932301",
+     "@balleronibolonga · 800 万 播放 · 11-20"
+    ],
+    [
+     "狗狗版",
+     "https://www.tiktok.com/@lucyloutheawsomedoodle/video/7711188638578642190",
+     "@lucyloutheawsomedoodle · 560 万 播放 · 11-23"
+    ],
+    [
+     "篮球版",
+     "https://www.tiktok.com/@overtime/video/7710371373968788749",
+     "@overtime · 210 万 播放 · 11-21"
+    ]
+   ],
+   "thumb": "assets/live/huss.webp"
+  },
   {
    "k": "fullprice",
    "n": "「He wanna pay full price」SNL 台词",
@@ -10,10 +180,10 @@
    ],
    "ai": 0,
    "what": "对口型一段 SNL（Druski）台词「He wanna pay full price」，字幕写自己舍得花、或不得不花很多钱的处境：过生日、养孩子、度假",
-   "why": "又是「固定音频 + 一行处境」。Virlo 统计本周 164 位创作者发布（本周新出现）；11-15 到 11-16 多条过 350 万，最高一条 660 万、9.8 万分享",
+   "why": "又是「固定音频 + 一行处境」。Virlo 统计本周 281 位创作者发布，比上周 123 位 +128%；代表视频一周 660 万→910 万（+38%），11-24 又一条跟拍打到 550 万",
    "pm": "吐槽「真的有人愿意原价买 / 不得不原价付」的消费瞬间，适合电商、礼物和节日节点",
    "kx": "「台词音频 + 处境字幕」模板：音频固定，用户只填一行「为什么要原价付」；也可做直播间的贵价礼物槽点和评论区音频表情",
-   "hot": "2026-11 月中起，本周新出现在 Virlo 榜；11-16 爆款到 11-20 已有 660 万播放",
+   "hot": "2026-11 月中起；11-16 爆款 11-20→11-27 从 660 万涨到 910 万（+38%）。Virlo 本周 281 位创作者、比上周 +128%",
    "hs": "2026-11-15",
    "sd": "2026-11-16",
    "src": "https://virlo.ai/trends",
@@ -24,34 +194,39 @@
     "label": "11-16 爆款"
    },
    "st": {
-    "pl": 6600000,
-    "lk": 1500000,
-    "sh": 98400,
-    "cm": 19500,
+    "pl": 9100000,
+    "lk": 1700000,
+    "sh": 105000,
+    "cm": 20800,
     "plat": "TikTok",
-    "rd": "2026-11-20",
+    "rd": "2026-11-27",
     "u": "https://www.tiktok.com/@a.sias1a/video/7708462202109299982"
    },
    "rx": [
     [
-     "本周 164 位创作者发布（本周新出现）",
+     "本周 281 位创作者发布，比上周 123 位 +128%",
      "https://virlo.ai/trends",
-     "第三方 Virlo 11-20 读数"
+     "第三方 Virlo 11-27 读数（asOf 18:07 UTC+8）"
+    ],
+    [
+     "11-24 跟拍",
+     "https://www.tiktok.com/@arlizle/video/7711416010955328782",
+     "@arlizle · 550 万 播放 · 11-24"
     ],
     [
      "#snl #druski 版",
      "https://www.tiktok.com/@anereslaila1/video/7708427947723509006",
-     "@anereslaila1 · 510 万 播放 · 11-15"
+     "@anereslaila1 · 610 万 播放 · 11-15"
     ],
     [
      "口播「HE WANNA PAY FULL PRICE」",
      "https://www.tiktok.com/@sparklyglitterymj/video/7708599985033563406",
-     "@sparklyglitterymj · 350 万 播放 · 11-16"
+     "@sparklyglitterymj · 450 万 播放 · 11-16"
     ],
     [
      "跟拍",
      "https://www.tiktok.com/@chandlerarnell/video/7708939043098086669",
-     "@chandlerarnell · 110 万 播放 · 11-17"
+     "@chandlerarnell · 170 万 播放 · 11-17"
     ]
    ],
    "thumb": "assets/live/fullprice.webp"
@@ -64,10 +239,10 @@
    ],
    "ai": 0,
    "what": "一个人把伴侣或朋友扛在肩上，对着镜子自拍，配同一段有节奏的音频；也有人用 CapCut 模板把旧照做成这个姿势",
-   "why": "动作只有一个，但画面是双人的。Virlo 统计本周 138 位创作者发布（本周新出现）；@marina_official 11-18 和男友的版本到 11-20 已有 1,400 万播放、19.1 万分享",
+   "why": "动作只有一个，但画面是双人的。代表视频一周 1,400 万→2,020 万（+44%）；11-24 @littlewifebiglife 一条到 11-27 已有 2,520 万播放、45.0 万分享。Virlo 本周 132 位创作者（上周 134 位），仍处峰值",
    "pm": "「一个姿势就能把两个人拍进同一张照片」比学一支舞更容易带动另一半出镜",
    "kx": "「双人姿势」合拍模板：识别到肩扛或引导用户摆出这个姿势再拍镜自拍；也可做成旧照一键生成同款姿势，适合情侣运营和节日玩法",
-   "hot": "本周新出现；11-18 爆款两天到 11-20 已有 1,400 万播放，11-15 夫妻版 360 万，并出现多条 CapCut 模板教程",
+   "hot": "11-15 前后起量；11-18 @marina_official 版 11-20→11-27 从 1,400 万涨到 2,020 万，11-24 又一条打到 2,520 万播放",
    "hs": "2026-11-15",
    "sd": "2026-11-18",
    "src": "https://virlo.ai/trends",
@@ -78,34 +253,44 @@
     "label": "11-18 爆款"
    },
    "st": {
-    "pl": 14000000,
-    "lk": 2100000,
-    "sh": 190700,
-    "cm": 10400,
+    "pl": 20200000,
+    "lk": 2800000,
+    "sh": 235500,
+    "cm": 13200,
     "plat": "TikTok",
-    "rd": "2026-11-20",
+    "rd": "2026-11-27",
     "u": "https://www.tiktok.com/@marina_official/video/7709536400919514401"
    },
    "rx": [
     [
-     "本周 138 位创作者发布（本周新出现）",
+     "本周 132 位创作者发布（上周 134 位，-1%）",
      "https://virlo.ai/trends",
-     "第三方 Virlo 11-20 读数"
+     "第三方 Virlo 11-27 读数（asOf 18:07 UTC+8）；仍标 peaking"
+    ],
+    [
+     "11-24 爆款（肩扛镜）",
+     "https://www.tiktok.com/@littlewifebiglife/video/7711463731380686110",
+     "@littlewifebiglife · 2520 万 播放 · 11-24"
+    ],
+    [
+     "11-22 跟拍",
+     "https://www.tiktok.com/@the.wahab.familyy/video/7710718902371749134",
+     "@the.wahab.familyy · 1470 万 播放 · 11-22"
     ],
     [
      "跟拍「finally hopping on this trend」",
      "https://www.tiktok.com/@camilla/video/7709239122732403998",
-     "@camilla · 440 万 播放 · 11-18"
+     "@camilla · 730 万 播放 · 11-18"
     ],
     [
      "夫妻版",
      "https://www.tiktok.com/@aureliadobre/video/7708063833499127070",
-     "@aureliadobre · 360 万 播放 · 11-15"
+     "@aureliadobre · 610 万 播放 · 11-15"
     ],
     [
      "CapCut 模板教程",
      "https://www.tiktok.com/@thecapcutterx/video/7708431039365909782",
-     "@thecapcutterx · 460 万 播放 · 11-16"
+     "@thecapcutterx · 600 万 播放 · 11-16"
     ]
    ],
    "thumb": "assets/live/shoulder.webp"
@@ -119,10 +304,10 @@
    ],
    "ai": 0,
    "what": "配 FINNEAS 在加拿大词曲名人堂演唱的 Feist《My Moon My Man》翻唱，把情侣照片或片段剪成蒙太奇；图集版会把「My Moon My Maaaaaan」一行字从第一张拉到第二张对准",
-   "why": "一句被拉长的歌词既是字幕也是转场。Virlo 统计「情侣蒙太奇」本周 667 位创作者（本周新出现），相关的「My moon / My man」标记版还有 395 位、比上周 +70%。The Tab、Know Your Meme 和 Billboard 本周都写了这篇",
+   "why": "一句被拉长的歌词既是字幕也是转场。代表视频一周 1,510 万→1,900 万，11-14 另一条爆款 1,360 万→2,130 万（+57%）。Virlo 统计情侣蒙太奇本周 646 位创作者（上周 914 位，-29%），总播放约 7.04 亿，仍是本周创作者数第一的格式",
    "pm": "情侣内容每年都缺新格式：把一行文案自动对齐到两张照片，比再做一个双人舞的门槛更低",
    "kx": "「双图文案对齐」模板：用户选两张照片，一行歌词从第一张拖到第二张自动对齐；也可做成情侣蒙太奇一键成片，适合节日和纪念日常",
-   "hot": "2026-11-07 图集文案对齐版出现；11-14 起蒙太奇集中爆量，11-16 @haleyybaylee 版到 11-20 已有 1,510 万播放",
+   "hot": "2026-11-07 图集文案对齐版出现；11-14 起蒙太奇集中爆量。11-16 @haleyybaylee 版一周 1,510 万→1,900 万，11-14 另一条 1,360 万→2,130 万",
    "hs": "2026-11-14",
    "sd": "2026-11-16",
    "src": "https://knowyourmeme.com/memes/my-moon-my-man-trend",
@@ -133,34 +318,39 @@
     "label": "11-16 爆款"
    },
    "st": {
-    "pl": 15100000,
-    "lk": 2200000,
-    "sh": 14900,
-    "cm": 1602,
+    "pl": 19000000,
+    "lk": 2800000,
+    "sh": 20900,
+    "cm": 1957,
     "plat": "TikTok",
-    "rd": "2026-11-20",
+    "rd": "2026-11-27",
     "u": "https://www.tiktok.com/@haleyybaylee/video/7708505666104708365"
    },
    "rx": [
     [
-     "情侣蒙太奇本周 667 位创作者（新出现）；标记版 395 位、比上周 +70%",
+     "情侣蒙太奇本周 646 位创作者（上周 914 位，-29%），总播放约 7.04 亿",
      "https://virlo.ai/trends",
-     "第三方 Virlo 11-20 读数（asOf 18:07 UTC+8）"
+     "第三方 Virlo 11-27 读数（asOf 18:07 UTC+8）"
+    ],
+    [
+     "11-21 跟拍",
+     "https://www.tiktok.com/@herediaal_/video/7710368931277524225",
+     "@herediaal_ · 1340 万 播放 · 11-21"
     ],
     [
      "11-14 爆款",
      "https://www.tiktok.com/@user.m3l3/video/7707940998030069025",
-     "@user.m3l3 · 1360 万 播放 · 11-14"
+     "@user.m3l3 · 2130 万 播放 · 11-14"
     ],
     [
      "「My maaaaaan」版",
      "https://www.tiktok.com/@gracie.meredith/video/7707793970235067669",
-     "@gracie.meredith · 840 万 播放 · 11-14"
+     "@gracie.meredith · 920 万 播放 · 11-14"
     ],
     [
      "跟拍",
      "https://www.tiktok.com/@iamonlyglenda/video/7708127624110804238",
-     "@iamonlyglenda · 600 万 播放 · 11-15"
+     "@iamonlyglenda · 950 万 播放 · 11-15"
     ]
    ],
    "vir": [
@@ -186,10 +376,10 @@
    ],
    "ai": 0,
    "what": "跟动画《山田君与7人魔女》里 Urara 双手托腮、左右摇摆的害羞舞，配加速版 Doja Cat《Like That》，旁边常常叠原作片段，字幕写「Talk to me Doja」",
-   "why": "动作只有左右晃，还可以跟原作动画对拍。Know Your Meme 11-12 收录；MakeViral 称 11-13 话题 #talktomedoja 下有 631 条视频、1,200 万播放。11-09 的跟跳到 11-20 已有 500 万播放、7.3 万分享",
+   "why": "动作只有左右晃，还可以跟原作动画对拍。11-09 的跟跳一周 500 万→730 万（+46%）、7.3 万分享",
    "pm": "「跟角色对拍」把学习成本和娱乐性绑在一起：一边是经典动画，一边是自己，对得越像越好玩",
    "kx": "「跟角色分屏对拍」：一边放动画或表情包，一边引导用户做同一个小动作并自动对齐节拍；直播间可做连麦跟跳",
-   "hot": "2026-11-07 原剪辑出现，11-09 起真人跟跳走红；@the_real.ryan 版到 11-20 已有 500 万播放",
+   "hot": "2026-11-07 原剪辑出现，11-09 起真人跟跳走红；@the_real.ryan 版 11-20→11-27 从 500 万涨到 730 万（+46%）",
    "hs": "2026-11-09",
    "sd": "2026-11-09",
    "src": "https://knowyourmeme.com/memes/talk-to-me-doja",
@@ -200,12 +390,12 @@
     "label": "跟跳爆款"
    },
    "st": {
-    "pl": 5000000,
-    "lk": 533100,
-    "sh": 73100,
-    "cm": 9676,
+    "pl": 7300000,
+    "lk": 667800,
+    "sh": 86600,
+    "cm": 11200,
     "plat": "TikTok",
-    "rd": "2026-11-20",
+    "rd": "2026-11-27",
     "u": "https://www.tiktok.com/@the_real.ryan/video/7706097117160361229"
    },
    "rx": [
@@ -217,17 +407,17 @@
     [
      "起点：「Speak to me Doja」原剪辑",
      "https://www.tiktok.com/@lovingbalanci/video/7705422899473173774",
-     "@lovingbalanci · 43.6 万 播放 · 11-07"
+     "@lovingbalanci · 44.5 万 播放 · 11-07"
     ],
     [
      "跟跳",
      "https://www.tiktok.com/@bunnicutieluv/video/7706351111191416095",
-     "@bunnicutieluv · 110 万 播放 · 11-10"
+     "@bunnicutieluv · 130 万 播放 · 11-10"
     ],
     [
      "床垫店老板版",
      "https://www.tiktok.com/@twin.cities.mattress/video/7706633127090834702",
-     "@twin.cities.mattress · 81.6 万 播放 · 11-11"
+     "@twin.cities.mattress · 91.4 万 播放 · 11-11"
     ]
    ],
    "thumb": "assets/live/doja.webp"
@@ -240,10 +430,10 @@
    ],
    "ai": 0,
    "what": "一段音频反复念「I saw you on 8th Avenue drinking a smoothie and you paid me no mind」，屏幕字幕写一个代入感强的处境：被无视、重复干活、一头雾水",
-   "why": "一句洗脑的抱怨台词 + 万能字幕位，什么处境都能套；代表视频本周仍涨，11-12 的跟拍一周 290 万→530 万",
+   "why": "一句洗脑的抱怨台词 + 万能字幕位，什么处境都能套。代表视频本周只涨 4.1%（740 万→770 万），但 11-12 的跟拍继续大涨，530 万→890 万（+68%）。该格式本周未再出现在 Virlo 榜首 12 条",
    "pm": "「台词音频 + 一行字幕」是生产成本最低的梗格式，用户只需要贡献一句处境",
    "kx": "「梗台词 + 字幕位」模板：音频固定，用户只填一行处境字幕；也可做评论区的音频表情和直播间的弹幕梗",
-   "hot": "2026-11-08 起出现；11-11 爆款 11-13→11-20 从 690 万涨到 740 万，11-12 跟拍从 290 万涨到 530 万",
+   "hot": "2026-11-08 起出现；11-11 爆款本周只涨到 770 万（+4.1%），11-12 跟拍 530 万→890 万（+68%）",
    "hs": "2026-11-08",
    "sd": "2026-11-11",
    "src": "https://virlo.ai/trends",
@@ -254,34 +444,29 @@
     "label": "爆款"
    },
    "st": {
-    "pl": 7400000,
+    "pl": 7700000,
     "lk": 1600000,
-    "sh": 135400,
-    "cm": 2830,
+    "sh": 136300,
+    "cm": 2811,
     "plat": "TikTok",
-    "rd": "2026-11-20",
+    "rd": "2026-11-27",
     "u": "https://www.tiktok.com/@chewbonio/video/7706597622114422038"
    },
    "rx": [
     [
-     "本周 200 位创作者发布（本周新出现）",
-     "https://virlo.ai/trends",
-     "第三方 Virlo 11-13 读数"
-    ],
-    [
      "跟拍",
      "https://www.tiktok.com/@more.dejankat/video/7707002136193699093",
-     "@more.dejankat · 530 万 播放 · 11-12"
+     "@more.dejankat · 890 万 播放 · 11-12"
     ],
     [
      "早期版",
      "https://www.tiktok.com/@ataraxyne/video/7705583005204630798",
-     "@ataraxyne · 110 万 播放 · 11-08"
+     "@ataraxyne · 120 万 播放 · 11-08"
     ],
     [
      "#8thavenue 版",
      "https://www.tiktok.com/@chlloewillson/video/7706435291506167061",
-     "@chlloewillson · 110 万 播放 · 11-10"
+     "@chlloewillson · 130 万 播放 · 11-10"
     ]
    ],
    "v": "音频来源按爆款作者 caption 自述（录自他人 story），未核实原始出处",
@@ -295,10 +480,10 @@
    ],
    "ai": 0,
    "what": "对口型动画《King of the Hill》里 Peggy 和 Bobby 的一段对话（「But you're not a Buddhist.」「Yes, I am, mom.」），字幕吐槽某个自称某种身份、行为却明显对不上的人",
-   "why": "熟悉的动画台词 + 「说一套做一套」的吐槽；Virlo 统计本周 82 位创作者（上周 127 位，-35%），已有爆款仍在涨，跟拍一条一周 400 万→610 万",
+   "why": "熟悉的动画台词 + 「说一套做一套」的吐槽。代表视频一周 450 万→480 万（+6.7%），跟拍 610 万→680 万。该格式本周未再出现在 Virlo 榜首 12 条，新创作者已从上周的下降趋势里退出榜单",
    "pm": "吐槽类台词梗靠「你身边也有这种人」传播，评论区会自发补充新版本",
    "kx": "「双人台词对口型」：台词分好 A / B 角色，好友各录一句自动合成；适合合拍或连麦对戏",
-   "hot": "2026-11-08 起；11-11 爆款 11-13→11-20 从 380 万涨到 450 万，另一条跟拍从 400 万涨到 610 万。Virlo 本周新创作者在减少",
+   "hot": "2026-11-08 起；11-11 爆款 11-20→11-27 从 450 万涨到 480 万，跟拍 610 万→680 万。本周未再出现在 Virlo 榜首",
    "hs": "2026-11-08",
    "sd": "2026-11-11",
    "src": "https://virlo.ai/trends",
@@ -309,29 +494,24 @@
     "label": "爆款"
    },
    "st": {
-    "pl": 4500000,
+    "pl": 4800000,
     "lk": 1100000,
-    "sh": 39200,
-    "cm": 3639,
+    "sh": 40100,
+    "cm": 3749,
     "plat": "TikTok",
-    "rd": "2026-11-20",
+    "rd": "2026-11-27",
     "u": "https://www.tiktok.com/@brookieistryingherbest/video/7706728557501795602"
    },
    "rx": [
     [
-     "本周 82 位创作者发布（上周 127 位，-35%）",
-     "https://virlo.ai/trends",
-     "第三方 Virlo 11-20 读数；已有爆款仍在涨"
-    ],
-    [
      "跟拍",
      "https://www.tiktok.com/@tygersbears/video/7705559840499797261",
-     "@tygersbears · 610 万 播放 · 11-08"
+     "@tygersbears · 680 万 播放 · 11-08"
     ],
     [
      "跟拍",
      "https://www.tiktok.com/@dookcumber/video/7706101823307795734",
-     "@dookcumber · 320 万 播放 · 11-09"
+     "@dookcumber · 350 万 播放 · 11-09"
     ]
    ],
    "thumb": "assets/live/buddhist.webp"
@@ -344,10 +524,10 @@
    ],
    "ai": 0,
    "what": "配《Human Nature》音频，镜头里的人慢慢伸手去摸一只猫，然后一把抱住，拍下猫的反应",
-   "why": "慢动作的期待 + 猫的真实反应，分享率仍然很高。Virlo 统计本周 76 位创作者（上周 118 位，-36%），但已有爆款还在加量：橘猫版一周 160 万→570 万",
+   "why": "慢动作的期待 + 猫的真实反应，分享率仍然很高。代表视频一周 560 万→750 万（+34%），橘猫版 570 万→1,040 万（+82%），另一条 11-12 跟拍 510 万→920 万。该格式本周未再出现在 Virlo 榜首 12 条，但已有爆款还在加量",
    "pm": "宠物真实反应仍是最稳的分享内容；但「突然抓猫」有动物福利争议，爆款作者都加注「猫没受伤」，做产品要设边界",
    "kx": "「宠物反应」接力话题：固定音频 + 一个动作，主人拍自家猫狗的反应；宠物社区可做成每周挑战",
-   "hot": "2026-11-08 起；11-10 爆款 11-13→11-20 从 420 万涨到 560 万，11-12 橘猫版从 160 万涨到 570 万（+256%）",
+   "hot": "2026-11-08 起；11-10 爆款 11-20→11-27 从 560 万涨到 750 万，11-12 橘猫版从 570 万涨到 1,040 万（+82%）",
    "hs": "2026-11-08",
    "sd": "2026-11-10",
    "src": "https://virlo.ai/trends",
@@ -358,44 +538,39 @@
     "label": "爆款"
    },
    "st": {
-    "pl": 5600000,
-    "lk": 1400000,
-    "sh": 222200,
-    "cm": 2305,
+    "pl": 7500000,
+    "lk": 1500000,
+    "sh": 230300,
+    "cm": 2495,
     "plat": "TikTok",
-    "rd": "2026-11-20",
+    "rd": "2026-11-27",
     "u": "https://www.tiktok.com/@thehurtfam/video/7706379353101274399"
    },
    "rx": [
     [
-     "本周 76 位创作者发布（上周 118 位，-36%）",
-     "https://virlo.ai/trends",
-     "第三方 Virlo 11-20 读数；已有爆款仍在涨"
-    ],
-    [
      "小猫版",
      "https://www.tiktok.com/@slyerstar_/video/7705600037522394398",
-     "@slyerstar_ · 620 万 播放 · 11-08"
+     "@slyerstar_ · 690 万 播放 · 11-08"
     ],
     [
      "跟拍",
      "https://www.tiktok.com/@im.mal.1k/video/7707134794601139469",
-     "@im.mal.1k · 510 万 播放 · 11-12"
+     "@im.mal.1k · 920 万 播放 · 11-12"
     ],
     [
      "橘猫版",
      "https://www.tiktok.com/@basic_orange_cats/video/7707086545471212831",
-     "@basic_orange_cats · 570 万 播放 · 11-12"
+     "@basic_orange_cats · 1040 万 播放 · 11-12"
     ],
     [
      "11-14 跟拍",
      "https://www.tiktok.com/@_emmahalcom_/video/7707812500149914894",
-     "@_emmahalcom_ · 450 万 播放 · 11-14"
+     "@_emmahalcom_ · 640 万 播放 · 11-14"
     ],
     [
      "11-15 跟拍",
      "https://www.tiktok.com/@urfavjen06/video/7708262024425311501",
-     "@urfavjen06 · 390 万 播放 · 11-15"
+     "@urfavjen06 · 490 万 播放 · 11-15"
     ]
    ],
    "thumb": "assets/live/strangercat.webp"
@@ -408,10 +583,10 @@
    ],
    "ai": 0,
    "what": "先放几张旧照或不太好看的照片，卡在「Wdym my card's been declined?」这句音频上切到现在变好看的自己；多数是图集",
-   "why": "before / after 反转 + 一句好笑台词，只要几张照片；视频版一周 240 万→320 万，图集版仍在涨",
+   "why": "before / after 反转 + 一句好笑台词，只要几张照片。视频版一周 320 万→400 万（+25%），图集版基本停涨（190 万→200 万、140 万持平）",
    "pm": "「旧照 vs 现在」是图集模式的天然玩法，和上月的「I'm so sorry」反转图集同一结构",
    "kx": "「before / after 图集」一键模板：选新旧照片自动卡点切换，可接美颜、妆造、穿搭产品",
-   "hot": "2026-11-07 起；11-08 视频版 11-13→11-20 从 240 万涨到 320 万（+33%），图集版 160 万→190 万、130 万→140 万",
+   "hot": "2026-11-07 起；11-08 视频版 11-20→11-27 从 320 万涨到 400 万（+25%），图集版基本停涨",
    "hs": "2026-11-07",
    "sd": "2026-11-08",
    "src": "https://virlo.ai/trends",
@@ -422,24 +597,19 @@
     "label": "视频版"
    },
    "st": {
-    "pl": 3200000,
-    "lk": 357400,
-    "sh": 70200,
-    "cm": 3162,
+    "pl": 4000000,
+    "lk": 397200,
+    "sh": 73800,
+    "cm": 3425,
     "plat": "TikTok",
-    "rd": "2026-11-20",
+    "rd": "2026-11-27",
     "u": "https://www.tiktok.com/@sharkboi_jake/video/7705730005799619853"
    },
    "rx": [
     [
-     "本周 155 位创作者发布（本周新出现）",
-     "https://virlo.ai/trends",
-     "第三方 Virlo 11-13 读数"
-    ],
-    [
      "图集版",
      "https://www.tiktok.com/@giorgi_bedoshvili/photo/7706208976727280903",
-     "@giorgi_bedoshvili · 190 万 播放 · 11-10"
+     "@giorgi_bedoshvili · 200 万 播放 · 11-10"
     ],
     [
      "图集版",
@@ -457,10 +627,10 @@
    ],
    "ai": 0,
    "what": "字幕「While they're out partying btw」配一段有节奏的喘气声，画面是自己在打游戏、在快餐店上班、在训练",
-   "why": "「别人在玩、我在卷」的自嘲 / 自夸，什么场景都能套；Dude Perfect 下场后本周还在猛涨。Virlo 统计本周 299 位创作者发布，比上周 114 位 +162%",
+   "why": "「别人在玩、我在卷」的自嘲 / 自夸，什么场景都能套。Dude Perfect 版一周仍涨 1,130 万→1,660 万（+47%），Subway 打工版 390 万→690 万。但 Virlo 统计本周只有 143 位创作者（上周 422 位，-66%），已标为 fading；同主题派生出独立的 Huss Huss Huss 音频",
    "pm": "「自律打卡」内容配上自嘲字幕更容易被转发",
    "kx": "「打卡反差」分享卡：学习、健身、加班打卡时自动套这句字幕和音频，适合自律类 App 和直播间的「陪伴学习」场景",
-   "hot": "2026-11-07 起；11-11 Dude Perfect 版 11-13→11-20 从 680 万涨到 1,130 万（+66%），11-17 又一条打到 3,080 万播放",
+   "hot": "2026-11-07 起；11-11 Dude Perfect 版 11-20→11-27 从 1,130 万涨到 1,660 万（+47%）。Virlo 本周新创作者 143 位（上周 422 位，-66%），已标 fading",
    "hs": "2026-11-07",
    "sd": "2026-11-11",
    "src": "https://virlo.ai/trends",
@@ -471,44 +641,34 @@
     "label": "Dude Perfect 版"
    },
    "st": {
-    "pl": 11300000,
-    "lk": 807000,
-    "sh": 128700,
-    "cm": 2506,
+    "pl": 16600000,
+    "lk": 1200000,
+    "sh": 197700,
+    "cm": 3941,
     "plat": "TikTok",
-    "rd": "2026-11-20",
+    "rd": "2026-11-27",
     "u": "https://www.tiktok.com/@dudeperfect/video/7706687987861474574"
    },
    "rx": [
     [
-     "本周 299 位创作者发布，比上周 +162%",
+     "本周 143 位创作者发布（上周 422 位，-66%），已标 fading",
      "https://virlo.ai/trends",
-     "第三方 Virlo 11-20 读数（asOf 18:07 UTC+8）"
-    ],
-    [
-     "本周最高播放（打游戏版）",
-     "https://www.tiktok.com/@larpniverse/video/7709154079179558175",
-     "@larpniverse · 3080 万 播放 · 11-17"
-    ],
-    [
-     "图集版",
-     "https://www.tiktok.com/@nevaehmosher/photo/7707841680929606943",
-     "@nevaehmosher · 340 万 播放 · 11-14"
+     "第三方 Virlo 11-27 读数（asOf 18:07 UTC+8）"
     ],
     [
      "GTA VI 加班版",
      "https://www.tiktok.com/@lacy/video/7709527233437650190",
-     "@lacy · 230 万 播放 · 11-18"
+     "@lacy · 320 万 播放 · 11-18"
     ],
     [
      "Subway 打工版",
      "https://www.tiktok.com/@user9485729499/video/7706023206984879391",
-     "@user9485729499 · 390 万 播放 · 11-09"
+     "@user9485729499 · 690 万 播放 · 11-09"
     ],
     [
      "跟拍",
      "https://www.tiktok.com/@drewwall_/video/7705244618807332110",
-     "@drewwall_ · 85.7 万 播放 · 11-07"
+     "@drewwall_ · 88.4 万 播放 · 11-07"
     ]
    ],
    "thumb": "assets/live/partying.webp"
@@ -521,10 +681,10 @@
    ],
    "ai": 0,
    "what": "两三个人对着一桌食物玩石头剪刀布，赢的人吃一口（或「or run」版：输了就跑）",
-   "why": "规则人人懂、每一局都马上揭晓；吃播 + 家人 / 情侣 / 姐妹互动，同一周多条 400 万以上",
+   "why": "规则人人懂、每一局都马上揭晓。代表视频一周 1,650 万→1,920 万（+16%），姐妹版 980 万→1,120 万。该格式本周未再出现在 Virlo 榜首 12 条",
    "pm": "简单的对抗规则自带悬念，适合做成互动玩法而不只是内容",
    "kx": "「直播间猜拳 PK」：主播和连麦嘉宾或观众猜拳决定谁吃、谁受罚，观众可送礼物押注；也可做成好友合拍小游戏",
-   "hot": "2026-11-07 同一天多条起量；代表视频 11-13→11-20 从 1,300 万涨到 1,650 万，姐妹版从 620 万涨到 980 万",
+   "hot": "2026-11-07 同一天多条起量；代表视频 11-20→11-27 从 1,650 万涨到 1,920 万，姐妹版 980 万→1,120 万",
    "hs": "2026-11-07",
    "sd": "2026-11-07",
    "src": "https://virlo.ai/trends",
@@ -535,29 +695,24 @@
     "label": "蟹棒版"
    },
    "st": {
-    "pl": 16500000,
-    "lk": 993600,
-    "sh": 31100,
-    "cm": 9317,
+    "pl": 19200000,
+    "lk": 1200000,
+    "sh": 37500,
+    "cm": 11100,
     "plat": "TikTok",
-    "rd": "2026-11-20",
+    "rd": "2026-11-27",
     "u": "https://www.tiktok.com/@miarace_/video/7705241175602515231"
    },
    "rx": [
     [
-     "本周 30 位创作者发布，比上周 +58%",
-     "https://virlo.ai/trends",
-     "第三方 Virlo 11-13 读数"
-    ],
-    [
      "姐妹版",
      "https://www.tiktok.com/@sistersisterzz/video/7705286295064464670",
-     "@sistersisterzz · 980 万 播放 · 11-07"
+     "@sistersisterzz · 1120 万 播放 · 11-07"
     ],
     [
      "情侣版",
      "https://www.tiktok.com/@candybites732/video/7705227803423214879",
-     "@candybites732 · 500 万 播放 · 11-07"
+     "@candybites732 · 520 万 播放 · 11-07"
     ]
    ],
    "thumb": "assets/live/rps.webp"
@@ -570,10 +725,10 @@
    ],
    "ai": 0,
    "what": "两个人（母女、姐妹、闺蜜）穿同款圣诞睡衣并排站，跟 DJ Izzy Duzzit 的《Deck the Halls x Blow the Whistle》混音跳 15 秒简单舞：扭胯、绕手、小跳、转圈、举拳",
-   "why": "起点是 @ayiahsoufi_ 带 #satire 的玩笑帖（「今年的圣诞舞大概都长这样」），结果大家真学了；动作只有几拍，妈妈一加入更好笑；第三方称 11-08 音频下约 3.19 万条视频",
+   "why": "起点是 @ayiahsoufi_ 带 #satire 的玩笑帖，结果大家真学了；动作只有几拍，妈妈一加入更好笑。「妈妈加入」版一周 2,120 万→2,370 万（+12%），Brooke Monk 版 1,610 万→1,800 万，情侣版 1,120 万→1,290 万",
    "pm": "节日「全家一起拍」的需求每年都有：一首辨识度高的歌 + 足够简单的动作，就能把不拍视频的人（妈妈）拉进来",
    "kx": "「家人 / 闺蜜合拍舞」模板：邀请一位好友或家人分屏同跳，自动对齐节拍拼成双人画面；直播间可做连麦同跳，照片也能生成宠物版",
-   "hot": "2026-11-01/02 起；11-04「妈妈加入」版 11-13→11-20 从 1,470 万涨到 2,120 万（+44%），Brooke Monk 版 1,210 万→1,610 万，情侣版 730 万→1,120 万",
+   "hot": "2026-11-01/02 起；11-04「妈妈加入」版 11-20→11-27 从 2,120 万涨到 2,370 万（+12%），Brooke Monk 版 1,610 万→1,800 万，情侣版 1,120 万→1,290 万",
    "hs": "2026-11-02",
    "sd": "2026-11-04",
    "src": "https://christmas-dance.com/",
@@ -584,12 +739,12 @@
     "label": "「妈妈加入」版"
    },
    "st": {
-    "pl": 21200000,
-    "lk": 2400000,
-    "sh": 94300,
-    "cm": 5651,
+    "pl": 23700000,
+    "lk": 2700000,
+    "sh": 106400,
+    "cm": 6377,
     "plat": "TikTok",
-    "rd": "2026-11-20",
+    "rd": "2026-11-27",
     "u": "https://www.tiktok.com/@calysta.belle/video/7704053710728498462"
    },
    "rx": [
@@ -601,24 +756,24 @@
     [
      "起点：「should we make a dance??」",
      "https://www.tiktok.com/@ayiahsoufi_/video/7703698484062407967",
-     "@ayiahsoufi_ · 860 万 播放 · 11-03"
+     "@ayiahsoufi_ · 940 万 播放 · 11-03"
     ],
     [
      "Brooke Monk 版",
      "https://www.tiktok.com/@brookemonk_/video/7705537326981827871",
-     "@brookemonk_ · 1610 万 播放 · 11-08"
+     "@brookemonk_ · 1800 万 播放 · 11-08"
     ],
     [
      "情侣版",
      "https://www.tiktok.com/@notnataliereynoldss/video/7705880878710263053",
-     "@notnataliereynoldss · 1120 万 播放 · 11-09"
+     "@notnataliereynoldss · 1290 万 播放 · 11-09"
     ]
    ],
    "vir": [
     [
      "原作者带妈妈的三人版",
      "https://www.tiktok.com/@ayiahsoufi_/video/7704076163399847198",
-     "@ayiahsoufi_ · 670 万 播放 · 11-04"
+     "@ayiahsoufi_ · 710 万 播放 · 11-04"
     ],
     [
      "换上圣诞睡衣再跳",
@@ -637,10 +792,10 @@
    ],
    "ai": 0,
    "what": "撸起袖子绷起一边二头肌，另一只手弯过来搭在上面，两条胳膊拼成一颗心，对镜头笑",
-   "why": "起点是评论区一句「send bicep hearts」：它是一个可以「送给别人」的手势；11-09 两条大跟拍本周仍涨到 2,180 万、1,440 万",
+   "why": "起点是评论区一句「send bicep hearts」：它是一个可以「送给别人」的手势。本周几乎停涨：代表视频 +1.2%（830 万→840 万），两条大跟拍分别 +2.8%、+4.9%，其余持平",
    "pm": "手势型梗的门槛比舞蹈还低，传得更广；「回复评论里的请求」本身就是接力机制",
    "kx": "「手势触发特效 / 礼物」：识别到二头肌比心就触发爱心特效或直播间点赞雨；私信里可做「给 TA 送一个 bicep heart」贴纸",
-   "hot": "2026-10-31 / 11-01 起；11-09 两条跟拍 11-13→11-20 分别从 2,000 万、1,260 万涨到 2,180 万、1,440 万",
+   "hot": "2026-10-31 / 11-01 起；本周几乎停涨，代表视频 830 万→840 万，11-09 两条大跟拍 2,180 万→2,240 万、1,440 万→1,510 万",
    "hs": "2026-11-01",
    "sd": "2026-11-01",
    "src": "https://jumponthetrend.app/trends/bicep-heart-ai-trend/",
@@ -651,29 +806,24 @@
     "label": "11-01 爆款"
    },
    "st": {
-    "pl": 8300000,
+    "pl": 8400000,
     "lk": 1300000,
-    "sh": 113300,
-    "cm": 3851,
+    "sh": 113900,
+    "cm": 3866,
     "plat": "TikTok",
-    "rd": "2026-11-20",
+    "rd": "2026-11-27",
     "u": "https://www.tiktok.com/@kavithageorge/video/7703044626931895583"
    },
    "rx": [
     [
-     "本周 174 位创作者发布，比上周 +2386%",
-     "https://virlo.ai/trends",
-     "第三方 Virlo 11-13 读数"
-    ],
-    [
      "最大一条跟拍",
      "https://www.tiktok.com/@artthuroficial_/video/7705803370358967553",
-     "@artthuroficial_ · 2180 万 播放 · 11-09"
+     "@artthuroficial_ · 2240 万 播放 · 11-09"
     ],
     [
      "跟拍",
      "https://www.tiktok.com/@marlon.noah/video/7705854126000753952",
-     "@marlon.noah · 1440 万 播放 · 11-09"
+     "@marlon.noah · 1510 万 播放 · 11-09"
     ],
     [
      "「im sad please send bicep hearts」",
@@ -698,10 +848,10 @@
    ],
    "ai": 0,
    "what": "窄走廊里，近处的人指向远处原地蹦跳的朋友，抬手往下「按」空气，朋友就缩成蹲姿；硬切后两人换位，再按一次",
-   "why": "配加速版俄语歌《Её парень》（Shluzov），一个镜头机关 + 两个人就能拍；10-25 起出现 AI 版（俄罗斯民间故事角色）",
+   "why": "一个镜头机关 + 两个人就能拍。代表视频一周 640 万→680 万（+6.2%），列出的二创播放全部持平",
    "pm": "「远近换位」是低成本的视觉错觉，换成 AI 角色也成立",
    "kx": "「远近换位」双人特效：前景的人一按手，远处的人就被「按」下去，切镜后互换；可做双人合拍滤镜或直播连麦互动",
-   "hot": "2026-10-18 双胞胎版先起量，10-24 走廊版定型；@john_stockman 版 11-13→11-20 从 530 万涨到 640 万（+21%）",
+   "hot": "2026-10-18 双胞胎版先起量，10-24 走廊版定型；@john_stockman 版 11-20→11-27 从 640 万涨到 680 万（+6.2%），二创停涨",
    "hs": "2026-10-24",
    "sd": "2026-10-24",
    "src": "https://jumponthetrend.app/trends/hop-hop-hop-dance-ai-trend/",
@@ -712,12 +862,12 @@
     "label": "走廊版"
    },
    "st": {
-    "pl": 6400000,
-    "lk": 720200,
-    "sh": 49100,
-    "cm": 8830,
+    "pl": 6800000,
+    "lk": 758400,
+    "sh": 51400,
+    "cm": 9468,
     "plat": "TikTok",
-    "rd": "2026-11-20",
+    "rd": "2026-11-27",
     "u": "https://www.tiktok.com/@john_stockman/video/7699849893854203157"
    },
    "rx": [
@@ -742,10 +892,10 @@
    ],
    "ai": 1,
    "what": "在昏暗酒店房间里，先把一部折叠手机翻开怼到镜头前，再展开一部更大的折叠屏，然后退后尽情跳舞并把手机抛起来；配俄语歌《Базовый минимум》（hook 里的「iPhone kupi」是「买一部 iPhone」）",
-   "why": "一个道具揭晓 + 一段尽兴的舞，很好仿。原作 @win.william_official 10-23 的「iPhone 5555」到 11-20 有 1.083 亿播放、110 万分享；同一天 @thecocovex 的 AI 换人版 2,950 万播放。Jump on the Trend 11-16 上线了 AI 模板",
+   "why": "一个道具揭晓 + 一段尽兴的舞，很好仿。原作一周 1.083 亿→1.183 亿（+9.2%，再加 1,000 万播放），同一天的 AI 换人版 2,950 万→3,170 万。新创作者规模仍未出现在 Virlo 本周榜",
    "pm": "「揭晓一个夸张道具，再进入高潮舞蹈」是可复用的 15 秒结构，也适合做一键换人",
    "kx": "「道具揭晓 + 高潮舞」模板：前几秒怼脸展示折叠/放大的手机，后面接同一段舞；支持用自己的照片换到酒店房间里跳",
-   "hot": "2026-10-23 原作和 AI 换人版同一天发出；11-16 第三方上线模板。11-19 第三方读原作 1.076 亿，11-20 平台读数 1.083 亿，仍在缓慢加量",
+   "hot": "2026-10-23 原作和 AI 换人版同一天发出；11-20→11-27 平台读数 1.083 亿→1.183 亿（+9.2%），仍在长尾加量。到本周五约 5 周",
    "hs": "2026-10-23",
    "sd": "2026-10-23",
    "src": "https://jumponthetrend.app/trends/iphone-kupi-dance-ai-trend/",
@@ -756,19 +906,19 @@
     "label": "原作「iPhone 5555」"
    },
    "st": {
-    "pl": 108300000,
-    "lk": 11900000,
-    "sh": 1100000,
-    "cm": 83400,
+    "pl": 118300000,
+    "lk": 12700000,
+    "sh": 1200000,
+    "cm": 92600,
     "plat": "TikTok",
-    "rd": "2026-11-20",
+    "rd": "2026-11-27",
     "u": "https://www.tiktok.com/@win.william_official/video/7699876919000468757"
    },
    "rx": [
     [
      "同一天的 AI 换人版",
      "https://www.tiktok.com/@thecocovex/video/7699881955302690068",
-     "@thecocovex · 2950 万 播放 · 10-23"
+     "@thecocovex · 3170 万 播放 · 10-23"
     ],
     [
      "原作 11-19 第三方读数 1.076 亿播放、1,190 万赞；AI 版 2,930 万",
@@ -776,359 +926,8 @@
      "第三方 Jump on the Trend，读数日期 11-19"
     ]
    ],
-   "v": "原作走红已约 4 周，本周主要是大视频的长尾加量和模板站补位，新创作者规模未在 Virlo 本周榜上看到",
+   "v": "原作走红已约 5 周，本周主要是大视频的长尾加量（再加 1,000 万播放），新创作者规模未在 Virlo 本周榜上看到",
    "thumb": "assets/live/kupi.webp"
-  },
-  {
-   "k": "bbywow",
-   "n": "「Bby Wow Guy」派对 STAFF 舞",
-   "p": [
-    "TikTok",
-    "Instagram"
-   ],
-   "ai": 1,
-   "what": "墨西哥成人礼派对上穿黑色 STAFF 衫的工作人员跳舞的老视频，10 月配上 KAROL G《BbY WOW》加速版重新走红，再被 AI 换人「Dime dime baby」",
-   "why": "十月全球第一的 TikTok 歌 × 一个表情到位的普通人；绿幕素材、品牌改 T 恤、AI 换人三条线同时跟",
-   "pm": "热歌把旧视频重新点燃：素材库里的旧名场面配上当周热歌就是新梗",
-   "kx": "「热歌 × 旧名场面」自动配对：给经典绿幕素材推荐当周热歌，用户一键换成自己或好友跳",
-   "hot": "原视频 2025-07；2026-10-12 配上《BbY WOW》后走红，10-17 起 AI 换人版；11-13→11-20 代表视频 1,030 万→1,110 万（+7.8%）",
-   "hs": "2026-10-12",
-   "sd": "2025-07-24",
-   "src": "https://www.makeviral.ai/templates/bby-wow-guy-ai-trend",
-   "m": {
-    "t": "tt",
-    "id": "7530706948828712197",
-    "o": "https://www.tiktok.com/@eve.el.cholo/video/7530706948828712197",
-    "label": "本人发的原片"
-   },
-   "st": {
-    "pl": 11100000,
-    "lk": 960900,
-    "sh": 71200,
-    "cm": 5298,
-    "plat": "TikTok",
-    "rd": "2026-11-20",
-    "u": "https://www.tiktok.com/@eve.el.cholo/video/7530706948828712197"
-   },
-   "rx": [
-    [
-     "AI 换人「Dime dime baby」",
-     "https://www.tiktok.com/@elmariobrox/video/7697698998819294484",
-     "@elmariobrox · 220 万 播放 · 10-17"
-    ],
-    [
-     "AI 版做法教程",
-     "https://www.tiktok.com/@kspjw7xc66/video/7698406193550642453",
-     "@kspjw7xc66 · 180 万 播放 · 10-19"
-    ],
-    [
-     "绿幕素材",
-     "https://www.tiktok.com/@greenscreenmemes.com/video/7695877225618377998",
-     "@greenscreenmemes.com · 140 万 播放 · 10-12"
-    ]
-   ],
-   "vir": [
-    [
-     "本人 10-18 新派对舞",
-     "https://www.tiktok.com/@eve.el.cholo/video/7697846924992367879",
-     "810 万播放 · 10-30 读数"
-    ],
-    [
-     "《BbY WOW》10 月 TikTok 新增 65.8 万条视频",
-     "https://tokchart.com/news/top-tiktok-songs-october-2026",
-     "Tokchart 第三方"
-    ]
-   ],
-   "v": "代表视频是 2025-07 的原片，播放量包含去年的积累；10 月走红时间来自 MakeViral 的时间线",
-   "thumb": "assets/live/bbywow.webp"
-  },
-  {
-   "k": "bulin47",
-   "n": "Bulin 47 街头即兴",
-   "p": [
-    "TikTok",
-    "Instagram"
-   ],
-   "ai": 1,
-   "what": "多米尼加歌手 Bulin 47 在马德里街头，对着路人的音箱即兴 19 秒 dembow；网友用 AI 把自己换进去",
-   "why": "画面只换人：街景、红光、手持镜头和声音都不变，换谁都一眼认出",
-   "pm": "真实名场面变成 AI 模板只用了 4 天（10-02 原片，10-06 首个换脸版）",
-   "hot": "2026-10-02 起，10-06 起 AI 换脸版；11-13→11-20 代表视频 1,650 万→1,820 万（+10%）",
-   "hs": "2026-10-02",
-   "sd": "2026-10-02",
-   "src": "https://sloptvnews.com/bulin-47-ai-video-template/",
-   "m": {
-    "t": "tt",
-    "id": "7691875916644994326",
-    "o": "https://www.tiktok.com/@kevincitooficial11/video/7691875916644994326",
-    "label": "原片"
-   },
-   "st": {
-    "pl": 18200000,
-    "lk": 2000000,
-    "sh": 128200,
-    "cm": 13000,
-    "plat": "TikTok",
-    "rd": "2026-11-20",
-    "u": "https://www.tiktok.com/@kevincitooficial11/video/7691875916644994326"
-   },
-   "vir": [
-    [
-     "IG 原帖约 780 万赞",
-     "https://www.instagram.com/reel/Dd-UOeUC6rl/",
-     "第三方 10-19 读数"
-    ]
-   ],
-   "kx": "「把自己放进名场面」模板：街景、镜头和声音不动，只替换主角",
-   "rx": [
-    [
-     "#bulin47freestyle 8,880 万播放 · 五个音频约 1.8 万条视频",
-     "https://jumponthetrend.app/trends/bulin-47-ai-trend/",
-     "第三方 10-14 读数"
-    ],
-    [
-     "AI 换人版",
-     "https://www.tiktok.com/@freddoapxj1/video/7695164076246289696",
-     "@freddoapxj1 · 270 万 播放 · 10-11"
-    ],
-    [
-     "另一版",
-     "https://www.tiktok.com/@visjanukcenaj/video/7694344166033132807",
-     "@visjanukcenaj · 95.3 万 播放 · 10-09"
-    ]
-   ],
-   "thumb": "assets/live/bulin47.webp"
-  },
-  {
-   "k": "janggeum",
-   "n": "大长今「长今，你在汤里放了什么？」",
-   "p": [
-    "抖音",
-    "B站",
-    "微博"
-   ],
-   "ai": 0,
-   "what": "模仿《大长今》配音腔，一本正经地问「长今，你在这碗汤里放了什么？」，答案越说越离谱",
-   "why": "全网都认得的老剧台词 + 固定问答句式，谁都能换个答案接着演；被叫作「大长今废话文学」",
-   "kx": "「名台词问答」接龙：固定上半句，用户填下半句并配同款腔调，可做成评论区接龙或连麦对戏玩法",
-   "pm": "老 IP 的一句台词就是现成模板：台词越固定，二创门槛越低",
-   "hot": "2026-10-01 起 B站出现「废话文学」视频，10-09 后模仿版密集出现，10-18 媒体报道；11-13→11-20 代表视频 22.4 万→23.1 万（+3.1%），已取消置顶",
-   "hs": "2026-10-01",
-   "sd": "2026-10-02",
-   "src": "https://news.qq.com/rain/a/20261018A07S6A00",
-   "m": {
-    "t": "bili",
-    "id": "BV1V9aU6VEKt",
-    "o": "https://www.bilibili.com/video/BV1V9aU6VEKt/",
-    "label": "废话文学版",
-    "v": 1
-   },
-   "st": {
-    "pl": 231235,
-    "lk": 9415,
-    "sh": 1146,
-    "cm": 356,
-    "plat": "B站",
-    "rd": "2026-11-20",
-    "u": "https://www.bilibili.com/video/BV1V9aU6VEKt/"
-   },
-   "rx": [
-    [
-     "多种演法版（含 AI 版，B站热门）",
-     "https://www.bilibili.com/video/BV1mSJt63Enj/",
-     "B站 @李如儒也是李蠕蠕 · 233.3 万 播放 · 10-16"
-    ],
-    [
-     "「肠筋，你在汤里放了什么」",
-     "https://www.bilibili.com/video/BV1yap16tETa/",
-     "B站 @干饭小困困 · 5.2 万 播放 · 10-14"
-    ],
-    [
-     "用废话文学开 small talk",
-     "https://www.bilibili.com/video/BV12MHQ65Etu/",
-     "B站 @Miracle觅奇 · 8,678 播放 · 10-08"
-    ]
-   ],
-   "vir": [
-    [
-     "新周刊 / 腾讯新闻报道",
-     "https://news.qq.com/rain/a/20261018A07S6A00",
-     "10-18"
-    ],
-    [
-     "澎湃新闻报道",
-     "https://www.thepaper.cn/newsDetail_forward_34275116",
-     "媒体"
-    ],
-    [
-     "新浪娱乐报道",
-     "https://ent.sina.cn/2026-10-19/detail-inivsnmf6419652.d.html",
-     "10-19"
-    ]
-   ],
-   "v": "据微博报道，原作来自抖音 @和安晗，但抖音数据从这里读不到，代表视频和数字用 B站",
-   "thumb": "assets/live/janggeum.webp"
-  },
-  {
-   "k": "iwly",
-   "n": "唱 Akon 的 AI 白猫",
-   "p": [
-    "TikTok"
-   ],
-   "ai": 1,
-   "what": "穿灯芯绒西装的白猫在夜里自拍，深情唱《I Wanna Love You》",
-   "why": "猫 × 人类夜店情歌的反差；配文「黑子会说是修音」",
-   "pm": "宠物版名场面天然适合「用你家猫生成」的付费模板",
-   "hot": "2026-10-01 起；11-13→11-20 仍涨 90 万播放（2,790 万→2,880 万）",
-   "hs": "2026-10-01",
-   "sd": "2026-10-01",
-   "src": "https://jumponthetrend.app/trends/pets/",
-   "m": {
-    "t": "tt",
-    "id": "7691621178405834006",
-    "o": "https://www.tiktok.com/@novoreel/video/7691621178405834006"
-   },
-   "st": {
-    "pl": 28800000,
-    "lk": 4200000,
-    "sh": 1900000,
-    "cm": 31700,
-    "plat": "TikTok",
-    "rd": "2026-11-20",
-    "u": "https://www.tiktok.com/@novoreel/video/7691621178405834006"
-   },
-   "kx": "「让你的宠物唱这首歌」AI 对口型模板，按歌曲上新，支持一键合拍原作",
-   "rx": [
-    [
-     "换成别的猫",
-     "https://www.tiktok.com/@fluffyfishlover/video/7694942402422820114",
-     "@fluffyfishlover · 1030 万 播放 · 10-10"
-    ],
-    [
-     "原作者续集",
-     "https://www.tiktok.com/@novoreel/video/7693228396641357078",
-     "@novoreel · 650 万 播放 · 10-06"
-    ]
-   ],
-   "thumb": "assets/live/iwly.webp"
-  },
-  {
-   "k": "toctoc",
-   "n": "「Toc Toc」单脚跳敲门舞",
-   "p": [
-    "TikTok",
-    "Instagram"
-   ],
-   "what": "法国艺人 Patrick Sébastien 2015 年的派对歌《Toc Toc》：单脚跳、抬手「敲门」、踢腿，一个人在空房间跳，或一群人在走廊里排队跳",
-   "why": "动作只有几拍、哪儿都能跳；从法国传到美国、德国、波兰，大学宿舍走廊版 4,500 万播放，AI 猫和 AI 角色 Jean Philanthrope 版又推了一波",
-   "pm": "老歌 + 极简动作 = 跨语言的全球舞；真人群舞、AI 宠物、AI 角色三条线同时跑",
-   "kx": "「多人接龙舞」玩法：直播间或群聊里每人录一段同款单脚跳敲门，自动拼成走廊排队群舞；宠物照片可生成 AI 同款",
-   "hot": "2026-09-24 起（法国宪兵官方号下场，法媒报道传到美德）；10-06 宿舍走廊版爆；11-13→11-20 宿舍版又涨 280 万播放（5,350 万→5,630 万）",
-   "hs": "2026-09-24",
-   "sd": "2026-10-06",
-   "src": "https://jumponthetrend.app/trends/toc-toc-dance-ai-trend/",
-   "m": {
-    "t": "tt",
-    "id": "7693363127001435422",
-    "o": "https://www.tiktok.com/@4thfloorboys/video/7693363127001435422",
-    "label": "宿舍走廊群舞"
-   },
-   "st": {
-    "pl": 56300000,
-    "lk": 6700000,
-    "sh": 403800,
-    "cm": 24400,
-    "plat": "TikTok",
-    "rd": "2026-11-20",
-    "u": "https://www.tiktok.com/@4thfloorboys/video/7693363127001435422"
-   },
-   "rx": [
-    [
-     "#toctoc 36,674 条视频 · 5.1 亿播放",
-     "https://jumponthetrend.app/trends/toc-toc-dance-ai-trend/",
-     "第三方（Jump on the Trend 转引 MakeViral 10-14 读数）"
-    ],
-    [
-     "多数人照跳的单人版",
-     "https://www.tiktok.com/@castinggastro/video/7690651551869799712",
-     "@castinggastro · 360 万 播放 · 09-28"
-    ],
-    [
-     "AI 虎斑猫版",
-     "https://www.tiktok.com/@shalunts_art/video/7692836935974407455",
-     "@shalunts_art · 160 万 播放 · 10-04"
-    ]
-   ],
-   "vir": [
-    [
-     "BBC Verify 追问 AI 角色 Jean Philanthrope",
-     "https://www.tiktok.com/@bbcnews/video/7694003880467696918",
-     "@bbcnews · 33.4 万播放 · 10-07"
-    ]
-   ],
-   "thumb": "assets/live/toctoc.webp"
-  },
-  {
-   "k": "aimoe",
-   "n": "DeepSeek / Claude / GPT 拟人 二创",
-   "p": [
-    "B站"
-   ],
-   "ai": 1,
-   "what": "把 AI 模型画成角色：DeepSeek 是蓝发「大肥鱼」鲸鱼娘，Claude 橙发、GPT 白发；网友给她们写剧情、翻唱、做新番",
-   "why": "人人每天在用的 AI 有了脸和性格；「DeepSeek 崩了」这类真实事件立刻变成剧情素材",
-   "kx": "让用户给自己常用的 AI 助手捏形象、定人设，再生成角色短剧或表情包；AI 产品本身也可以 IP 化运营",
-   "pm": "用户会给工具「立人设」：情感连接比功能说明更容易传播",
-   "hot": "「大肥鱼」形象约 2026-07 起流行，9 月中旬起 B站二创密集；11-13→11-20 代表视频几乎停涨（514.9 万→516.3 万），「人是猫」翻唱仍涨 17.7 万；已取消置顶",
-   "hs": "2026-09-14",
-   "sd": "2026-10-15",
-   "src": "https://news.qq.com/rain/a/20261009A0ARW600",
-   "m": {
-    "t": "bili",
-    "id": "BV1uaJy6ZE9P",
-    "o": "https://www.bilibili.com/video/BV1uaJy6ZE9P/",
-    "label": "DeepSeek 崩了的那天",
-    "v": 1
-   },
-   "st": {
-    "pl": 5163075,
-    "lk": 214627,
-    "sh": 2509,
-    "cm": 4316,
-    "plat": "B站",
-    "rd": "2026-11-20",
-    "u": "https://www.bilibili.com/video/BV1uaJy6ZE9P/"
-   },
-   "rx": [
-    [
-     "大肥鱼翻唱《人是猫》",
-     "https://www.bilibili.com/video/BV1fYpn6SEk9/",
-     "B站 @星落落_oi · 426.9 万 播放 · 10-11"
-    ],
-    [
-     "和其他角色「面基」",
-     "https://www.bilibili.com/video/BV1cJaB6dEg5/",
-     "B站 @小陈的脚凑凑的 · 236.6 万 播放 · 10-01"
-    ],
-    [
-     "DS × Claude 新番风短片",
-     "https://www.bilibili.com/video/BV191Yr6bEYy/",
-     "B站 @黑猫勇者 · 62.8 万 播放 · 09-14"
-    ]
-   ],
-   "vir": [
-    [
-     "腾讯新闻：拟人形象投票，鲸鱼娘约 314.5 万票",
-     "https://news.qq.com/rain/a/20261009A0ARW600",
-     "10-09"
-    ],
-    [
-     "vgover：Claude × DeepSeek 二创走红海外",
-     "https://www.vgover.com/news/241494",
-     "10-19"
-    ]
-   ],
-   "thumb": "assets/live/aimoe.webp"
   },
   {
    "k": "fruitnovela",
@@ -1138,9 +937,9 @@
    ],
    "ai": 1,
    "what": "香蕉、草莓、菠萝变成西语肥皂剧角色，AI 生成连载短剧，每集结尾留悬念",
-   "why": "老套路剧情 × 低成本 3D 角色；西语 / 英语区十几个账号同时连载，粉丝按集催更",
+   "why": "老套路剧情 × 低成本 3D 角色；西语 / 英语区多个账号仍在连载。10-26 这一集一周再涨 39%（310 万→430 万），走红已超 6 周但这一集还在明显加量",
    "pm": "AI 把连载短剧的生产成本压到接近零；让人回来看的是悬念，不是制作",
-   "hot": "2026-09 中旬起火西语区，多账号日更；10-26 这一集 11-13→11-20 从 260 万涨到 310 万（+19%）",
+   "hot": "2026-09 中旬起火西语区，多账号日更；10-26 这一集 11-20→11-27 从 310 万涨到 430 万（+39%）。走红已超 6 周，本周仍有可核验的加量",
    "hs": "2026-09-13",
    "sd": "2026-10-26",
    "src": "https://lightreel.ai/blogs/whats-trending-on-tiktok",
@@ -1151,12 +950,12 @@
     "label": "@rayitoons 最新一集"
    },
    "st": {
-    "pl": 3100000,
-    "lk": 325300,
-    "sh": 7758,
-    "cm": 1469,
+    "pl": 4300000,
+    "lk": 467000,
+    "sh": 11200,
+    "cm": 2448,
     "plat": "TikTok",
-    "rd": "2026-11-20",
+    "rd": "2026-11-27",
     "u": "https://www.tiktok.com/@rayitoons/video/7701113457629826326"
    },
    "vir": [
@@ -1171,20 +970,21 @@
     [
      "另一账号的全剧情版",
      "https://www.tiktok.com/@aifuritstory3/video/7684993236980616478",
-     "@aifuritstory3 · 88.7 万 播放 · 09-13"
+     "@aifuritstory3 · 90.6 万 播放 · 09-13"
     ],
     [
      "二创账号连载",
      "https://www.tiktok.com/@meowverse0811/video/7689464030066445590",
-     "@meowverse0811 · 82.3 万 播放 · 09-25"
+     "@meowverse0811 · 85.2 万 播放 · 09-25"
     ],
     [
      "英语区账号版",
      "https://www.tiktok.com/@tutti.frutti0682/video/7695033130721250582",
-     "@tutti.frutti0682 · 66.3 万 播放 · 10-10"
+     "@tutti.frutti0682 · 66.7 万 播放 · 10-10"
     ]
    ],
-   "thumb": "assets/live/fruitnovela.webp"
+   "thumb": "assets/live/fruitnovela.webp",
+   "v": "系列走红约 09 月中旬，已超 6 周；保留依据是 10-26 这一集本周仍 +39%（310 万→430 万）"
   }
  ]
 }
