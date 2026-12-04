@@ -1,0 +1,201 @@
+{
+ "id": "2026-W50",
+ "range": "2026-12-07 ~ 12-11",
+ "start": "2026-12-07",
+ "end": "2026-12-11",
+ "status": "本周更新中",
+ "patterns": [
+  {
+   "t": "穿搭和变美对比出了两条新格式",
+   "d": "「Wearing vs Styling」是本周体量最大的新条目：@dubbers17 11-28 一条到 12-04 已有 6,040 万播放、930 万赞；另一账号 11-27 跟拍 320 万。Virlo 滚动 7 日 125 位创作者、+89%，本工作周发帖 77 条（+5%），比多数新格式更稳。「Genie you have 4 wishes」用四个编号愿望做变美蒙太奇，11-28 @xennoa 一条已有 480 万，12-01 仍有不同账号跟拍约 68 万；但发帖高峰在 11-28～29，本工作周已降到每天个位数。Card declined 变美视频版一周持平在 400 万，图集版 200 万→230 万",
+   "ex": [
+    "wearing",
+    "genie",
+    "declined"
+   ]
+  },
+  {
+   "t": "情侣蒙太奇仍是第一格式，并分出宠物分支",
+   "d": "My Moon My Man 代表视频一周 1,900 万→2,130 万，11-14 另一条已到 2,580 万，11-21 跟拍 1,340 万→1,790 万（+34%）。Virlo 滚动 7 日 733 位创作者（+18%），总播放约 8.06 亿，仍是第一；本工作周新发帖 301 条（上周同期 535 条，-44%）。猫版「My Moon My Meow」本周新上榜：明确标注猫版音频的视频 11-26 一条到 12-04 已有 390 万，Virlo 滚动 7 日 474 位创作者，本工作周发帖 182 条（+203%），是本周发帖增速最快的格式",
+   "ex": [
+    "mymoon",
+    "meow"
+   ]
+  },
+  {
+   "t": "礼花卡点和双人姿势还在出爆款，新创作者开始回落",
+   "d": "Boom Clap 代表视频一周 6,230 万→7,390 万（+19%），11-22 跟拍 2,260 万→3,550 万（+57%），11-25 花絮版 1,570 万→3,180 万（+103%）；本周还有 11-25、11-27 的新视频打到 1,970 万和 1,630 万。但新创作者明显减少：Virlo 滚动 7 日 106 位（-55%），本工作周 62 条（-54%）。肩扛镜代表视频 2,020 万→2,310 万，12-01 @coreyandsavi 一条到 12-04 已有 1,280 万播放；滚动 7 日创作者 +20%，本工作周发帖则 -54%。圣诞合拍 2,370 万→2,470 万（+4.2%），继续放缓",
+   "ex": [
+    "boomclap",
+    "shoulder",
+    "xmasdance"
+   ]
+  },
+  {
+   "t": "口播、许愿和软曝光还在涨，部分新发帖已经过峰",
+   "d": "新增「Who's That?」关系软曝光：11-22 @ericmemba 一条到 12-04 已有 990 万播放，11-23～27 还有 4 条不同账号在 390 万～710 万；Virlo 滚动 7 日 242 位、+73%，但发帖高峰在 11-28，本工作周已降到 62 条（-67%）。「I wish for…」已离开 Virlo 本周榜，代表视频仍 2,120 万→2,680 万（+26%）。Huss 原作 5,180 万→5,960 万（+15%），新创作者 -30%，本工作周发帖 -77%。full price 代表视频 910 万→1,060 万，跟拍最高 +124%，但创作者 -76%",
+   "ex": [
+    "whosthat",
+    "wish",
+    "huss",
+    "fullprice"
+   ]
+  },
+  {
+   "t": "简单对局还在传，部分台词和动作已经停涨",
+   "d": "石头剪刀布一周 1,920 万→2,170 万（+13%），姐妹版 1,120 万→1,230 万。Talk to Me Doja 只 +6.8%，列出的二创基本停涨。8th Avenue、Buddhist 和二头肌比心的代表视频一周持平。伸手摸猫只 +1.3%。「While they're partying」本身 +4.8%，但 GTA 加班版 320 万→610 万（+91%），11-25 猫咪版已有 460 万播放、52.0 万分享",
+   "ex": [
+    "rps",
+    "doja",
+    "partying",
+    "bicep"
+   ]
+  }
+ ],
+ "change": {
+  "up": [
+   [
+    "开期时仍在涨：Wearing vs Styling 穿搭对比",
+    "wearing"
+   ],
+   [
+    "My Moon My Meow 猫咪分支",
+    "meow"
+   ],
+   [
+    "Boom Clap 已有爆款和本周新视频",
+    "boomclap"
+   ],
+   [
+    "肩扛镜自拍",
+    "shoulder"
+   ]
+  ],
+  "down": [
+   [
+    "开期时新创作者已在减少：Huss Huss Huss",
+    "huss"
+   ],
+   [
+    "He wanna pay full price",
+    "fullprice"
+   ],
+   [
+    "Who's That? 和 Genie 的发帖高峰已过",
+    "whosthat"
+   ],
+   [
+    "二头肌比心、8th Avenue、Buddhist 代表视频已停涨",
+    "bicep"
+   ]
+  ],
+  "note": "开期沿用 W49 定稿（12-04）时的 20 条实时和读数。穿搭对比和猫咪蒙太奇预计继续。下周五复核：iPhone Kupi 已满 6 周且增速降到 +3.3%，若停涨则移出；已停涨的二头肌比心、8th Avenue、Buddhist；Who's That? 和 Genie 本工作周新发帖已回落，看已有爆款是否还在涨；以及代表视频只有 390 万的 My Moon My Meow，是否出现更大的爆款。"
+ },
+ "log": [
+  "12-04 开期：沿用 W49 定稿时的 20 条实时条目。"
+ ],
+ "thumbs": {
+  "wearing": "assets/weeks/2026-W50/wearing.webp",
+  "genie": "assets/weeks/2026-W50/genie.webp",
+  "meow": "assets/weeks/2026-W50/meow.webp",
+  "whosthat": "assets/weeks/2026-W50/whosthat.webp",
+  "wish": "assets/weeks/2026-W50/wish.webp",
+  "boomclap": "assets/weeks/2026-W50/boomclap.webp",
+  "huss": "assets/weeks/2026-W50/huss.webp",
+  "fullprice": "assets/weeks/2026-W50/fullprice.webp",
+  "shoulder": "assets/weeks/2026-W50/shoulder.webp",
+  "mymoon": "assets/weeks/2026-W50/mymoon.webp",
+  "doja": "assets/weeks/2026-W50/doja.webp",
+  "smoothie": "assets/weeks/2026-W50/smoothie.webp",
+  "buddhist": "assets/weeks/2026-W50/buddhist.webp",
+  "strangercat": "assets/weeks/2026-W50/strangercat.webp",
+  "declined": "assets/weeks/2026-W50/declined.webp",
+  "partying": "assets/weeks/2026-W50/partying.webp",
+  "rps": "assets/weeks/2026-W50/rps.webp",
+  "xmasdance": "assets/weeks/2026-W50/xmasdance.webp",
+  "bicep": "assets/weeks/2026-W50/bicep.webp",
+  "kupi": "assets/weeks/2026-W50/kupi.webp"
+ },
+ "cards": {
+  "wearing": {
+   "n": "「Wearing vs Styling」穿搭对比",
+   "s": "Wearing vs Styling"
+  },
+  "genie": {
+   "n": "「Genie you have 4 wishes」变美四连",
+   "s": "4 wishes 变美"
+  },
+  "meow": {
+   "n": "「My Moon My Meow」猫咪蒙太奇",
+   "s": "My Moon My Meow"
+  },
+  "whosthat": {
+   "n": "「Who's That?」关系软曝光",
+   "s": "Who's That 软曝光"
+  },
+  "wish": {
+   "n": "「I wish for…」Willow 愿望梗",
+   "s": "I wish for…"
+  },
+  "boomclap": {
+   "n": "「Boom Clap」礼花卡点",
+   "s": "Boom Clap 礼花"
+  },
+  "huss": {
+   "n": "「Huss Huss Huss」In This Town",
+   "s": "Huss Huss Huss"
+  },
+  "fullprice": {
+   "n": "「He wanna pay full price」SNL 台词",
+   "s": "Pay full price"
+  },
+  "shoulder": {
+   "n": "肩扛镜自拍",
+   "s": "肩扛镜自拍"
+  },
+  "mymoon": {
+   "n": "「My Moon My Man」情侣蒙太奇",
+   "s": "My Moon My Man"
+  },
+  "doja": {
+   "n": "「Talk to Me Doja」害羞摇摆舞",
+   "s": "Talk to Me Doja"
+  },
+  "smoothie": {
+   "n": "「I saw you on 8th Avenue drinking a smoothie」",
+   "s": "8th Avenue 台词"
+  },
+  "buddhist": {
+   "n": "「But you're not a Buddhist」台词对口型",
+   "s": "Not a Buddhist"
+  },
+  "strangercat": {
+   "n": "「Human Nature」伸手摸猫",
+   "s": "伸手摸猫"
+  },
+  "declined": {
+   "n": "「Wdym my card's been declined?」变美图集",
+   "s": "Card declined 变美"
+  },
+  "partying": {
+   "n": "「While they're out partying btw」",
+   "s": "While they're partying"
+  },
+  "rps": {
+   "n": "石头剪刀布抢食挑战",
+   "s": "猜拳抢食"
+  },
+  "xmasdance": {
+   "n": "「Deck the Halls」圣诞睡衣双人舞",
+   "s": "圣诞睡衣双人舞"
+  },
+  "bicep": {
+   "n": "「Bicep heart」二头肌比心",
+   "s": "二头肌比心"
+  },
+  "kupi": {
+   "n": "「iPhone Kupi」折叠手机舞",
+   "s": "iPhone Kupi 舞"
+  }
+ }
+}
