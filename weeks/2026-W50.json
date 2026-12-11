@@ -3,98 +3,109 @@
  "range": "2026-12-07 ~ 12-11",
  "start": "2026-12-07",
  "end": "2026-12-11",
- "status": "本周更新中",
+ "status": "已定稿",
  "patterns": [
   {
-   "t": "穿搭和变美对比出了两条新格式",
-   "d": "「Wearing vs Styling」是本周体量最大的新条目：@dubbers17 11-28 一条到 12-04 已有 6,040 万播放、930 万赞；另一账号 11-27 跟拍 320 万。Virlo 滚动 7 日 125 位创作者、+89%，本工作周发帖 77 条（+5%），比多数新格式更稳。「Genie you have 4 wishes」用四个编号愿望做变美蒙太奇，11-28 @xennoa 一条已有 480 万，12-01 仍有不同账号跟拍约 68 万；但发帖高峰在 11-28～29，本工作周已降到每天个位数。Card declined 变美视频版一周持平在 400 万，图集版 200 万→230 万",
+   "t": "本周新走红的是对口型吐槽、一起长大蒙太奇和慢动作 MV",
+   "d": "新增「Panem today, Panem tomorrow, Panem forever」：12-07 @booktokerrslover13 一条到 12-11 已有 410 万播放、100 万赞，12-06～12-08 另有不同账号在 110 万～310 万；Virlo 滚动 7 日 268 位创作者，本周榜第一，但发帖高峰 12-07（108 位）后 12-10 已降到 7 位。新增「Losing our baby faces together」情侣 / 亲子多年照片蒙太奇：12-08 @juju_des 到 12-11 已有 290 万，另有 3 条不同账号在 160 万～240 万；Virlo 滚动 7 日 180 位，本周榜第二。新增 Avril Lavigne「I'm With You」慢动作版：12-06 @ryleearnold 一条已有 1,320 万、14.6 万分享，12-05 @captaintoddb 一条 950 万；Virlo 滚动 7 日 172 位（上周 13 位），本工作周新发帖 96 条（上周同期 75 条），是三条新趋势里本周仍在加速的一条",
    "ex": [
-    "wearing",
-    "genie",
-    "declined"
+    "panem",
+    "babyfaces",
+    "imwithyou"
    ]
   },
   {
-   "t": "情侣蒙太奇仍是第一格式，并分出宠物分支",
-   "d": "My Moon My Man 代表视频一周 1,900 万→2,130 万，11-14 另一条已到 2,580 万，11-21 跟拍 1,340 万→1,790 万（+34%）。Virlo 滚动 7 日 733 位创作者（+18%），总播放约 8.06 亿，仍是第一；本工作周新发帖 301 条（上周同期 535 条，-44%）。猫版「My Moon My Meow」本周新上榜：明确标注猫版音频的视频 11-26 一条到 12-04 已有 390 万，Virlo 滚动 7 日 474 位创作者，本工作周发帖 182 条（+203%），是本周发帖增速最快的格式",
+   "t": "穿搭对比和肩扛镜的已有爆款继续大涨，还在出新爆款",
+   "d": "Wearing vs Styling 代表视频一周 6,040 万→7,960 万（+32%），11-29、11-30 另有两条跟拍到 1,920 万、1,599 万；但 Virlo 滚动 7 日创作者从 165 位降到 60 位，本工作周新发帖只剩 9 条（上周同期 132 条）。肩扛镜代表视频 2,310 万→2,510 万，12-01 @coreyandsavi 1,280 万→2,000 万（+56%），12-07 @silver_sister_says 又一条到 12-11 已有 4,140 万播放、40.4 万分享；Virlo 仍标 peaking",
+   "ex": [
+    "wearing",
+    "shoulder"
+   ]
+  },
+  {
+   "t": "礼花、许愿、猜拳和软曝光的已有爆款仍在涨，新创作者普遍回落",
+   "d": "Boom Clap 代表视频 7,390 万→8,060 万（+9.1%），花絮版 3,180 万→3,980 万（+25%），MakeTrend 音频榜仍排第 1。「I wish for…」2,680 万→2,940 万（+9.7%）。猜拳抢食 2,170 万→2,340 万（+7.8%）。「Who's That?」代表视频 990 万→1,140 万（+15%），12-07 @louisrussell_ 一条已有 1,060 万，但 Virlo 滚动 7 日创作者 231→42（-82%）。Huss 原作 5,960 万→6,330 万（+6.2%），狗狗版 +21%",
+   "ex": [
+    "boomclap",
+    "wish",
+    "whosthat",
+    "rps"
+   ]
+  },
+  {
+   "t": "情侣蒙太奇和猫咪分支明显退潮",
+   "d": "My Moon My Man 代表视频一周只 +2.8%（2,130 万→2,190 万），Virlo 滚动 7 日创作者从 691 位降到 92 位，由 peaking 转为 fading。上周新上榜、本工作周发帖 +203% 的「My Moon My Meow」本周 Virlo 滚动 7 日只剩 4 位创作者（上周 472 位），已标 archived；代表视频 390 万→420 万（+7.7%），已有视频仍在小幅加量",
    "ex": [
     "mymoon",
     "meow"
    ]
   },
   {
-   "t": "礼花卡点和双人姿势还在出爆款，新创作者开始回落",
-   "d": "Boom Clap 代表视频一周 6,230 万→7,390 万（+19%），11-22 跟拍 2,260 万→3,550 万（+57%），11-25 花絮版 1,570 万→3,180 万（+103%）；本周还有 11-25、11-27 的新视频打到 1,970 万和 1,630 万。但新创作者明显减少：Virlo 滚动 7 日 106 位（-55%），本工作周 62 条（-54%）。肩扛镜代表视频 2,020 万→2,310 万，12-01 @coreyandsavi 一条到 12-04 已有 1,280 万播放；滚动 7 日创作者 +20%，本工作周发帖则 -54%。圣诞合拍 2,370 万→2,470 万（+4.2%），继续放缓",
+   "t": "11 月初走红的一批台词和动作连续两周基本停涨",
+   "d": "8th Avenue 770 万→780 万（+1.3%）、Buddhist 持平在 480 万、伸手摸猫 760 万→770 万（+1.3%）、二头肌比心 840 万→850 万（+1.2%）、Card declined 400 万→410 万（+2.5%）；Talk to Me Doja 780 万→810 万（+3.8%），full price 代表视频 1,060 万→1,070 万（+0.9%）。Genie 代表视频镜像读数约 502 万，Virlo 滚动 7 日只剩 5 位创作者，已标 fading。圣诞双人舞 2,470 万→2,580 万（+4.5%）",
    "ex": [
-    "boomclap",
-    "shoulder",
-    "xmasdance"
-   ]
-  },
-  {
-   "t": "口播、许愿和软曝光还在涨，部分新发帖已经过峰",
-   "d": "新增「Who's That?」关系软曝光：11-22 @ericmemba 一条到 12-04 已有 990 万播放，11-23～27 还有 4 条不同账号在 390 万～710 万；Virlo 滚动 7 日 242 位、+73%，但发帖高峰在 11-28，本工作周已降到 62 条（-67%）。「I wish for…」已离开 Virlo 本周榜，代表视频仍 2,120 万→2,680 万（+26%）。Huss 原作 5,180 万→5,960 万（+15%），新创作者 -30%，本工作周发帖 -77%。full price 代表视频 910 万→1,060 万，跟拍最高 +124%，但创作者 -76%",
-   "ex": [
-    "whosthat",
-    "wish",
-    "huss",
-    "fullprice"
-   ]
-  },
-  {
-   "t": "简单对局还在传，部分台词和动作已经停涨",
-   "d": "石头剪刀布一周 1,920 万→2,170 万（+13%），姐妹版 1,120 万→1,230 万。Talk to Me Doja 只 +6.8%，列出的二创基本停涨。8th Avenue、Buddhist 和二头肌比心的代表视频一周持平。伸手摸猫只 +1.3%。「While they're partying」本身 +4.8%，但 GTA 加班版 320 万→610 万（+91%），11-25 猫咪版已有 460 万播放、52.0 万分享",
-   "ex": [
-    "rps",
+    "smoothie",
+    "bicep",
     "doja",
-    "partying",
-    "bicep"
+    "genie"
    ]
   }
  ],
  "change": {
   "up": [
    [
-    "开期时仍在涨：Wearing vs Styling 穿搭对比",
+    "新增「Panem forever」对口型：代表视频 12-07 发布，到 12-11 已有 410 万播放；Virlo 滚动 7 日 268 位创作者，本周榜第一",
+    "panem"
+   ],
+   [
+    "新增「Losing our baby faces together」：代表视频 290 万；Virlo 滚动 7 日 180 位，本周榜第二",
+    "babyfaces"
+   ],
+   [
+    "新增 Avril「I'm With You」慢动作版：12-06 一条 1,320 万；Virlo 滚动 7 日创作者 13→172，本工作周新发帖仍多于上周同期",
+    "imwithyou"
+   ],
+   [
+    "Wearing vs Styling 代表视频 6,040 万→7,960 万（+32%）；肩扛镜 12-07 新爆款到 4,140 万，12-01 跟拍 +56%",
     "wearing"
    ],
    [
-    "My Moon My Meow 猫咪分支",
-    "meow"
-   ],
-   [
-    "Boom Clap 已有爆款和本周新视频",
+    "Boom Clap 7,390 万→8,060 万，花絮版 +25%；「I wish for…」+9.7%；猜拳抢食 +7.8%；「Who's That?」+15%，12-07 新视频 1,060 万",
     "boomclap"
-   ],
-   [
-    "肩扛镜自拍",
-    "shoulder"
    ]
   ],
   "down": [
    [
-    "开期时新创作者已在减少：Huss Huss Huss",
-    "huss"
+    "My Moon My Man：Virlo 滚动 7 日创作者 691→92，转为 fading；代表视频只 +2.8%",
+    "mymoon"
    ],
    [
-    "He wanna pay full price",
-    "fullprice"
+    "My Moon My Meow：Virlo 滚动 7 日创作者 472→4，已标 archived",
+    "meow"
    ],
    [
-    "Who's That? 和 Genie 的发帖高峰已过",
-    "whosthat"
+    "Wearing vs Styling 新发帖回落：本工作周 9 条（上周同期 132 条）",
+    "wearing"
    ],
    [
-    "二头肌比心、8th Avenue、Buddhist 代表视频已停涨",
+    "Genie、full price 和 11 月初的一批台词动作基本停涨或新创作者所剩无几",
+    "genie"
+   ],
+   [
+    "移出 iPhone Kupi（走红 10-23，已约 7 周，一周只 +1.9%）；仍在榜上接近停涨的：二头肌比心 +1.2%、8th Avenue +1.3%、Buddhist 持平",
     "bicep"
    ]
   ],
-  "note": "开期沿用 W49 定稿（12-04）时的 20 条实时和读数。穿搭对比和猫咪蒙太奇预计继续。下周五复核：iPhone Kupi 已满 6 周且增速降到 +3.3%，若停涨则移出；已停涨的二头肌比心、8th Avenue、Buddhist；Who's That? 和 Genie 本工作周新发帖已回落，看已有爆款是否还在涨；以及代表视频只有 390 万的 My Moon My Meow，是否出现更大的爆款。"
+  "note": "12-11 定稿：本周主线换成三条新走红的格式——「Panem forever」对口型（Virlo 本周榜第一，268 位创作者）、一起长大蒙太奇和 Avril 慢动作 MV。穿搭对比、肩扛镜、Boom Clap 的已有爆款仍在大涨，肩扛镜 12-07 还出了一条 4,140 万的新爆款，但多数 11 月格式的新创作者明显回落。情侣蒙太奇转为 fading，猫咪分支已被 Virlo 归档。iPhone Kupi 超过 6 周且只剩长尾加量，已移出。"
  },
  "log": [
+  "12-11 定稿更新：新增 Panem forever 对口型、Losing our baby faces together 一起长大蒙太奇、Avril「I'm With You」慢动作版（均有 12-11 TikTok 平台读数 + 不同账号二创 + 当天 Virlo 创作者数）。移出 1 条：iPhone Kupi（走红 10-23 已约 7 周，一周只 +1.9%）。Genie 代表视频和 mymoon 两条二创的 TikTok 页面当日返回 statusCode 10231，oembed 仍可播放，数字改用 TikTok 镜像 tikwm 读数并注明。全部 TikTok 链接 12-11 重新读数。",
   "12-04 开期：沿用 W49 定稿时的 20 条实时条目。"
  ],
  "thumbs": {
+  "babyfaces": "assets/weeks/2026-W50/babyfaces.webp",
+  "panem": "assets/weeks/2026-W50/panem.webp",
+  "imwithyou": "assets/weeks/2026-W50/imwithyou.webp",
   "wearing": "assets/weeks/2026-W50/wearing.webp",
   "genie": "assets/weeks/2026-W50/genie.webp",
   "meow": "assets/weeks/2026-W50/meow.webp",
@@ -113,10 +124,21 @@
   "partying": "assets/weeks/2026-W50/partying.webp",
   "rps": "assets/weeks/2026-W50/rps.webp",
   "xmasdance": "assets/weeks/2026-W50/xmasdance.webp",
-  "bicep": "assets/weeks/2026-W50/bicep.webp",
-  "kupi": "assets/weeks/2026-W50/kupi.webp"
+  "bicep": "assets/weeks/2026-W50/bicep.webp"
  },
  "cards": {
+  "babyfaces": {
+   "n": "「Losing our baby faces together」一起长大蒙太奇",
+   "s": "一起长大蒙太奇"
+  },
+  "panem": {
+   "n": "「Panem today, Panem tomorrow, Panem forever」忠诚宣誓对口型",
+   "s": "Panem forever 对口型"
+  },
+  "imwithyou": {
+   "n": "Avril Lavigne「I'm With You」慢动作 MV 复刻",
+   "s": "I'm With You 慢动作"
+  },
   "wearing": {
    "n": "「Wearing vs Styling」穿搭对比",
    "s": "Wearing vs Styling"
@@ -192,10 +214,6 @@
   "bicep": {
    "n": "「Bicep heart」二头肌比心",
    "s": "二头肌比心"
-  },
-  "kupi": {
-   "n": "「iPhone Kupi」折叠手机舞",
-   "s": "iPhone Kupi 舞"
   }
  }
 }
