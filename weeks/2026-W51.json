@@ -3,11 +3,21 @@
  "range": "2026-12-14 ~ 12-18",
  "start": "2026-12-14",
  "end": "2026-12-18",
- "status": "本周更新中",
+ "status": "已定稿",
  "patterns": [
   {
-   "t": "本周新走红的是对口型吐槽、一起长大蒙太奇和慢动作 MV",
-   "d": "新增「Panem today, Panem tomorrow, Panem forever」：12-07 @booktokerrslover13 一条到 12-11 已有 410 万播放、100 万赞，12-06～12-08 另有不同账号在 110 万～310 万；Virlo 滚动 7 日 268 位创作者，本周榜第一，但发帖高峰 12-07（108 位）后 12-10 已降到 7 位。新增「Losing our baby faces together」情侣 / 亲子多年照片蒙太奇：12-08 @juju_des 到 12-11 已有 290 万，另有 3 条不同账号在 160 万～240 万；Virlo 滚动 7 日 180 位，本周榜第二。新增 Avril Lavigne「I'm With You」慢动作版：12-06 @ryleearnold 一条已有 1,320 万、14.6 万分享，12-05 @captaintoddb 一条 950 万；Virlo 滚动 7 日 172 位（上周 13 位），本工作周新发帖 96 条（上周同期 75 条），是三条新趋势里本周仍在加速的一条",
+   "t": "本周新走红的是对口型吐槽、前后对比图集、眼神表演和 AI 影院模板",
+   "d": "新增 6 条：「Doomsday, you like that?」热情遇冷对口型，Virlo 滚动 7 日 580 位创作者，本周榜第一，12-12～12-16 多条不同账号在 120 万～220 万；「Tell me baby do you recognize me」前后对比图集，388 位，12-13 @emilyhessey_ 图集 320 万；眼神表演挑战，216 位（上周 1 位），12-13 @that.sip.girl 370 万；「Unicorn toothpaste」发光嘴对口型，122 位（上周 4 位），12-14 @itsbaba83 850 万、21.9 万分享；「17 products」伪素颜化妆对口型，177 位，原作 280 万；「Theater going insane」影院观众为照片疯狂，129 位，12-12 @taravsanomali 460 万。Doomsday、眼神挑战和影院模板的每日发帖在 12-17 已明显回落",
+   "ex": [
+    "doomsday",
+    "recognize",
+    "eyetrend",
+    "unicorn"
+   ]
+  },
+  {
+   "t": "上周的三条新趋势继续涨，但走向分化",
+   "d": "「Panem forever」代表视频一周 410 万→1,000 万（+144%），但 Virlo 滚动 7 日创作者 313→137，已标 fading。一起长大蒙太奇代表视频 290 万→330 万（+14%），12-10 跟拍 +42%，Virlo 滚动 7 日创作者 205→410，标 rising。Avril 慢动作版代表视频 1,320 万→1,470 万（+11%），12-05 跟拍 +46%，12-14 品牌账号一条到 1,960 万，Virlo 标 peaking",
    "ex": [
     "panem",
     "babyfaces",
@@ -15,109 +25,121 @@
    ]
   },
   {
-   "t": "穿搭对比和肩扛镜的已有爆款继续大涨，还在出新爆款",
-   "d": "Wearing vs Styling 代表视频一周 6,040 万→7,960 万（+32%），11-29、11-30 另有两条跟拍到 1,920 万、1,599 万；但 Virlo 滚动 7 日创作者从 165 位降到 60 位，本工作周新发帖只剩 9 条（上周同期 132 条）。肩扛镜代表视频 2,310 万→2,510 万，12-01 @coreyandsavi 1,280 万→2,000 万（+56%），12-07 @silver_sister_says 又一条到 12-11 已有 4,140 万播放、40.4 万分享；Virlo 仍标 peaking",
+   "t": "11 月走红的爆款仍在加量，但新创作者普遍退场",
+   "d": "代表视频一周：Wearing vs Styling 7,960 万→8,506 万（+6.9%），猜拳抢食 +7.7%，「While they're out partying」+7.7%，肩扛镜 +5.2%（12-07 新爆款 4,140 万→4,640 万），「Who's That?」+6.1%，Huss +3.3%，Boom Clap +3.1%，「I wish for…」+3.1%。但 Virlo 滚动 7 日创作者：肩扛镜 116→9，Boom Clap 169→37，Wearing vs Styling 158→58，「Who's That?」40→10",
    "ex": [
+    "shoulder",
     "wearing",
-    "shoulder"
+    "rps",
+    "boomclap"
    ]
   },
   {
-   "t": "礼花、许愿、猜拳和软曝光的已有爆款仍在涨，新创作者普遍回落",
-   "d": "Boom Clap 代表视频 7,390 万→8,060 万（+9.1%），花絮版 3,180 万→3,980 万（+25%），MakeTrend 音频榜仍排第 1。「I wish for…」2,680 万→2,940 万（+9.7%）。猜拳抢食 2,170 万→2,340 万（+7.8%）。「Who's That?」代表视频 990 万→1,140 万（+15%），12-07 @louisrussell_ 一条已有 1,060 万，但 Virlo 滚动 7 日创作者 231→42（-82%）。Huss 原作 5,960 万→6,330 万（+6.2%），狗狗版 +21%",
-   "ex": [
-    "boomclap",
-    "wish",
-    "whosthat",
-    "rps"
-   ]
-  },
-  {
-   "t": "情侣蒙太奇和猫咪分支明显退潮",
-   "d": "My Moon My Man 代表视频一周只 +2.8%（2,130 万→2,190 万），Virlo 滚动 7 日创作者从 691 位降到 92 位，由 peaking 转为 fading。上周新上榜、本工作周发帖 +203% 的「My Moon My Meow」本周 Virlo 滚动 7 日只剩 4 位创作者（上周 472 位），已标 archived；代表视频 390 万→420 万（+7.7%），已有视频仍在小幅加量",
+   "t": "My Moon My Man 情侣蒙太奇的新创作者回升",
+   "d": "Virlo 滚动 7 日创作者 66→99，由 fading 改标 rising；代表视频一周 2,190 万→2,270 万（+3.7%），12-12～12-17 仍有新跟拍",
    "ex": [
     "mymoon",
-    "meow"
+    "babyfaces"
    ]
   },
   {
-   "t": "11 月初走红的一批台词和动作连续两周基本停涨",
-   "d": "8th Avenue 770 万→780 万（+1.3%）、Buddhist 持平在 480 万、伸手摸猫 760 万→770 万（+1.3%）、二头肌比心 840 万→850 万（+1.2%）、Card declined 400 万→410 万（+2.5%）；Talk to Me Doja 780 万→810 万（+3.8%），full price 代表视频 1,060 万→1,070 万（+0.9%）。Genie 代表视频镜像读数约 502 万，Virlo 滚动 7 日只剩 5 位创作者，已标 fading。圣诞双人舞 2,470 万→2,580 万（+4.5%）",
+   "t": "移出 9 条已退潮的 11 月格式",
+   "d": "二头肌比心走红已近 7 周，代表视频持平 850 万；Genie、My Moon My Meow、full price、8th Avenue、Buddhist、伸手摸猫、Card declined 均被 Virlo 标 archived，代表视频一周 +0%～+2.4%；Talk to Me Doja 代表视频 +1.2%，连续两周基本停涨",
    "ex": [
-    "smoothie",
-    "bicep",
-    "doja",
-    "genie"
+    "xmasdance",
+    "partying"
    ]
   }
  ],
  "change": {
   "up": [
    [
-    "开期时仍在涨：Avril「I'm With You」慢动作版",
+    "新增「Doomsday, you like that?」对口型：Virlo 滚动 7 日 580 位创作者，本周榜第一",
+    "doomsday"
+   ],
+   [
+    "新增「Tell me baby do you recognize me」图集：388 位创作者；眼神表演挑战 216 位（上周 1 位）",
+    "recognize"
+   ],
+   [
+    "新增 Unicorn toothpaste：代表视频 850 万；「17 products」177 位；影院为你疯狂 129 位",
+    "unicorn"
+   ],
+   [
+    "「Panem forever」代表视频 410 万→1,000 万（+144%）；一起长大蒙太奇 Virlo 创作者 205→410",
+    "panem"
+   ],
+   [
+    "Avril 慢动作版代表视频 +11%，12-05 跟拍 +46%；My Moon My Man Virlo 创作者 66→99，改标 rising",
     "imwithyou"
-   ],
-   [
-    "肩扛镜 12-07 新爆款",
-    "shoulder"
-   ],
-   [
-    "Wearing vs Styling 已有爆款",
-    "wearing"
-   ],
-   [
-    "Boom Clap 已有爆款",
-    "boomclap"
    ]
   ],
   "down": [
    [
-    "开期时新发帖已回落：「Panem forever」对口型",
+    "移出 9 条：二头肌比心、Genie、My Moon My Meow、full price、8th Avenue、Buddhist、伸手摸猫、Card declined、Talk to Me Doja",
+    "xmasdance"
+   ],
+   [
+    "「Panem forever」Virlo 创作者 313→137，已标 fading",
     "panem"
    ],
    [
-    "My Moon My Man 情侣蒙太奇",
-    "mymoon"
-   ],
-   [
-    "My Moon My Meow 已被 Virlo 归档",
-    "meow"
-   ],
-   [
-    "Genie、8th Avenue、Buddhist、二头肌比心基本停涨",
-    "genie"
+    "肩扛镜 Virlo 创作者 116→9；Boom Clap 169→37；Wearing vs Styling 158→58",
+    "shoulder"
    ]
   ],
-  "note": "开期沿用 W50 定稿（12-11）时的 22 条实时和读数。三条新趋势里，「Panem forever」和一起长大蒙太奇在 12-10 的每日发帖已降到个位数，下周五复核是否退潮；Avril 慢动作版本工作周仍在加速。下周五复核：已被 Virlo 归档的 My Moon My Meow；转为 fading 的 My Moon My Man；基本停涨且走红接近 6 周的二头肌比心、8th Avenue、Buddhist、伸手摸猫；以及代表视频读数依赖镜像的 Genie。"
+  "note": "12-18 定稿：本周主线是 6 条新走红的格式，以对口型吐槽、前后对比和表演挑战为主，Virlo 本周榜第一是「Doomsday, you like that?」（580 位创作者）。上周新增的三条里，一起长大蒙太奇和 Avril 慢动作版仍在涨，「Panem forever」代表视频一周涨到 1,000 万，但新发帖已回落。11 月走红的爆款仍在加量，新创作者却普遍退场。9 条已退潮的 11 月格式移出，实时剩 19 条。"
  },
  "log": [
+  "12-18 定稿更新：新增 6 条——Doomsday 热情遇冷对口型、Tell me baby do you recognize me 前后对比图集、眼神表演挑战、Unicorn toothpaste 发光嘴对口型、17 products 伪素颜化妆对口型、Theater going insane 影院为你疯狂（均有 12-18 TikTok 平台读数 + 不同账号二创或 Virlo 创作者数）。移出 9 条：二头肌比心（走红近 7 周，持平）、Genie、My Moon My Meow、full price、8th Avenue、Buddhist、伸手摸猫、Card declined（Virlo 已 archived，一周 +0%～+2.4%）、Talk to Me Doja（+1.2%）。Huss 的一条二创（@overtime 篮球版）已删除（statusCode 10204），从 rx 移除。Wearing vs Styling、Boom Clap 代表视频及部分二创的 TikTok 页面当日返回 statusCode 10231，oembed 仍可播放，数字改用 TikTok 镜像 tikwm 读数并注明。全部 TikTok 链接 12-18 重新读数。",
   "12-11 开期：沿用 W50 定稿时的 22 条实时条目。"
  ],
  "thumbs": {
+  "doomsday": "assets/weeks/2026-W51/doomsday.webp",
+  "unicorn": "assets/weeks/2026-W51/unicorn.webp",
+  "eyetrend": "assets/weeks/2026-W51/eyetrend.webp",
+  "products17": "assets/weeks/2026-W51/products17.webp",
+  "theater": "assets/weeks/2026-W51/theater.webp",
+  "recognize": "assets/weeks/2026-W51/recognize.webp",
   "babyfaces": "assets/weeks/2026-W51/babyfaces.webp",
   "panem": "assets/weeks/2026-W51/panem.webp",
   "imwithyou": "assets/weeks/2026-W51/imwithyou.webp",
   "wearing": "assets/weeks/2026-W51/wearing.webp",
-  "genie": "assets/weeks/2026-W51/genie.webp",
-  "meow": "assets/weeks/2026-W51/meow.webp",
   "whosthat": "assets/weeks/2026-W51/whosthat.webp",
   "wish": "assets/weeks/2026-W51/wish.webp",
   "boomclap": "assets/weeks/2026-W51/boomclap.webp",
   "huss": "assets/weeks/2026-W51/huss.webp",
-  "fullprice": "assets/weeks/2026-W51/fullprice.webp",
   "shoulder": "assets/weeks/2026-W51/shoulder.webp",
   "mymoon": "assets/weeks/2026-W51/mymoon.webp",
-  "doja": "assets/weeks/2026-W51/doja.webp",
-  "smoothie": "assets/weeks/2026-W51/smoothie.webp",
-  "buddhist": "assets/weeks/2026-W51/buddhist.webp",
-  "strangercat": "assets/weeks/2026-W51/strangercat.webp",
-  "declined": "assets/weeks/2026-W51/declined.webp",
   "partying": "assets/weeks/2026-W51/partying.webp",
   "rps": "assets/weeks/2026-W51/rps.webp",
-  "xmasdance": "assets/weeks/2026-W51/xmasdance.webp",
-  "bicep": "assets/weeks/2026-W51/bicep.webp"
+  "xmasdance": "assets/weeks/2026-W51/xmasdance.webp"
  },
  "cards": {
+  "doomsday": {
+   "n": "「Doomsday, you like that?」热情遇冷对口型",
+   "s": "Doomsday 热情遇冷"
+  },
+  "unicorn": {
+   "n": "「Unicorn toothpaste」发光嘴对口型",
+   "s": "Unicorn toothpaste"
+  },
+  "eyetrend": {
+   "n": "「Eye trend」眼神表演挑战",
+   "s": "眼神表演挑战"
+  },
+  "products17": {
+   "n": "「He has no idea I'm wearing 17 products」伪素颜化妆对口型",
+   "s": "17 products 伪素颜"
+  },
+  "theater": {
+   "n": "「Theater going insane」影院观众为你疯狂",
+   "s": "影院为你疯狂"
+  },
+  "recognize": {
+   "n": "「Tell me baby do you recognize me」前后对比变美图集",
+   "s": "你还认得出我吗"
+  },
   "babyfaces": {
    "n": "「Losing our baby faces together」一起长大蒙太奇",
    "s": "一起长大蒙太奇"
@@ -133,14 +155,6 @@
   "wearing": {
    "n": "「Wearing vs Styling」穿搭对比",
    "s": "Wearing vs Styling"
-  },
-  "genie": {
-   "n": "「Genie you have 4 wishes」变美四连",
-   "s": "4 wishes 变美"
-  },
-  "meow": {
-   "n": "「My Moon My Meow」猫咪蒙太奇",
-   "s": "My Moon My Meow"
   },
   "whosthat": {
    "n": "「Who's That?」关系软曝光",
@@ -158,10 +172,6 @@
    "n": "「Huss Huss Huss」In This Town",
    "s": "Huss Huss Huss"
   },
-  "fullprice": {
-   "n": "「He wanna pay full price」SNL 台词",
-   "s": "Pay full price"
-  },
   "shoulder": {
    "n": "肩扛镜自拍",
    "s": "肩扛镜自拍"
@@ -169,26 +179,6 @@
   "mymoon": {
    "n": "「My Moon My Man」情侣蒙太奇",
    "s": "My Moon My Man"
-  },
-  "doja": {
-   "n": "「Talk to Me Doja」害羞摇摆舞",
-   "s": "Talk to Me Doja"
-  },
-  "smoothie": {
-   "n": "「I saw you on 8th Avenue drinking a smoothie」",
-   "s": "8th Avenue 台词"
-  },
-  "buddhist": {
-   "n": "「But you're not a Buddhist」台词对口型",
-   "s": "Not a Buddhist"
-  },
-  "strangercat": {
-   "n": "「Human Nature」伸手摸猫",
-   "s": "伸手摸猫"
-  },
-  "declined": {
-   "n": "「Wdym my card's been declined?」变美图集",
-   "s": "Card declined 变美"
   },
   "partying": {
    "n": "「While they're out partying btw」",
@@ -201,10 +191,6 @@
   "xmasdance": {
    "n": "「Deck the Halls」圣诞睡衣双人舞",
    "s": "圣诞睡衣双人舞"
-  },
-  "bicep": {
-   "n": "「Bicep heart」二头肌比心",
-   "s": "二头肌比心"
   }
  }
 }

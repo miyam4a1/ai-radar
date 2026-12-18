@@ -1,0 +1,191 @@
+{
+ "id": "2026-W52",
+ "range": "2026-12-21 ~ 12-25",
+ "start": "2026-12-21",
+ "end": "2026-12-25",
+ "status": "本周更新中",
+ "patterns": [
+  {
+   "t": "本周新走红的是对口型吐槽、前后对比图集、眼神表演和 AI 影院模板",
+   "d": "新增 6 条：「Doomsday, you like that?」热情遇冷对口型，Virlo 滚动 7 日 580 位创作者，本周榜第一，12-12～12-16 多条不同账号在 120 万～220 万；「Tell me baby do you recognize me」前后对比图集，388 位，12-13 @emilyhessey_ 图集 320 万；眼神表演挑战，216 位（上周 1 位），12-13 @that.sip.girl 370 万；「Unicorn toothpaste」发光嘴对口型，122 位（上周 4 位），12-14 @itsbaba83 850 万、21.9 万分享；「17 products」伪素颜化妆对口型，177 位，原作 280 万；「Theater going insane」影院观众为照片疯狂，129 位，12-12 @taravsanomali 460 万。Doomsday、眼神挑战和影院模板的每日发帖在 12-17 已明显回落",
+   "ex": [
+    "doomsday",
+    "recognize",
+    "eyetrend",
+    "unicorn"
+   ]
+  },
+  {
+   "t": "上周的三条新趋势继续涨，但走向分化",
+   "d": "「Panem forever」代表视频一周 410 万→1,000 万（+144%），但 Virlo 滚动 7 日创作者 313→137，已标 fading。一起长大蒙太奇代表视频 290 万→330 万（+14%），12-10 跟拍 +42%，Virlo 滚动 7 日创作者 205→410，标 rising。Avril 慢动作版代表视频 1,320 万→1,470 万（+11%），12-05 跟拍 +46%，12-14 品牌账号一条到 1,960 万，Virlo 标 peaking",
+   "ex": [
+    "panem",
+    "babyfaces",
+    "imwithyou"
+   ]
+  },
+  {
+   "t": "11 月走红的爆款仍在加量，但新创作者普遍退场",
+   "d": "代表视频一周：Wearing vs Styling 7,960 万→8,506 万（+6.9%），猜拳抢食 +7.7%，「While they're out partying」+7.7%，肩扛镜 +5.2%（12-07 新爆款 4,140 万→4,640 万），「Who's That?」+6.1%，Huss +3.3%，Boom Clap +3.1%，「I wish for…」+3.1%。但 Virlo 滚动 7 日创作者：肩扛镜 116→9，Boom Clap 169→37，Wearing vs Styling 158→58，「Who's That?」40→10",
+   "ex": [
+    "shoulder",
+    "wearing",
+    "rps",
+    "boomclap"
+   ]
+  },
+  {
+   "t": "My Moon My Man 情侣蒙太奇的新创作者回升",
+   "d": "Virlo 滚动 7 日创作者 66→99，由 fading 改标 rising；代表视频一周 2,190 万→2,270 万（+3.7%），12-12～12-17 仍有新跟拍",
+   "ex": [
+    "mymoon",
+    "babyfaces"
+   ]
+  },
+  {
+   "t": "移出 9 条已退潮的 11 月格式",
+   "d": "二头肌比心走红已近 7 周，代表视频持平 850 万；Genie、My Moon My Meow、full price、8th Avenue、Buddhist、伸手摸猫、Card declined 均被 Virlo 标 archived，代表视频一周 +0%～+2.4%；Talk to Me Doja 代表视频 +1.2%，连续两周基本停涨",
+   "ex": [
+    "xmasdance",
+    "partying"
+   ]
+  }
+ ],
+ "change": {
+  "up": [
+   [
+    "开期时仍在涨：一起长大蒙太奇（Virlo 创作者 205→410）",
+    "babyfaces"
+   ],
+   [
+    "Avril「I'm With You」慢动作版（Virlo 标 peaking）",
+    "imwithyou"
+   ],
+   [
+    "Unicorn toothpaste（每日发帖 12-14～12-17 连续在 19～27 位）",
+    "unicorn"
+   ],
+   [
+    "My Moon My Man（Virlo 创作者 66→99）",
+    "mymoon"
+   ]
+  ],
+  "down": [
+   [
+    "开期时新发帖已回落：「Doomsday, you like that?」（12-17 降到 27 位）",
+    "doomsday"
+   ],
+   [
+    "「Panem forever」对口型（Virlo 已标 fading）",
+    "panem"
+   ],
+   [
+    "肩扛镜、Boom Clap、Wearing vs Styling 新创作者大幅减少",
+    "shoulder"
+   ]
+  ],
+  "note": "开期沿用 W51 定稿（12-18）时的 19 条实时和读数。下周五复核：新发帖已回落的 Doomsday、眼神表演挑战和影院模板；已标 fading 的「Panem forever」；走红已约 6.5 周的圣诞双人舞；以及 Virlo 已归档但已有爆款仍在加量的「While they're out partying」和猜拳抢食。"
+ },
+ "log": [
+  "12-18 开期：沿用 W51 定稿时的 19 条实时条目。"
+ ],
+ "thumbs": {
+  "doomsday": "assets/weeks/2026-W52/doomsday.webp",
+  "unicorn": "assets/weeks/2026-W52/unicorn.webp",
+  "eyetrend": "assets/weeks/2026-W52/eyetrend.webp",
+  "products17": "assets/weeks/2026-W52/products17.webp",
+  "theater": "assets/weeks/2026-W52/theater.webp",
+  "recognize": "assets/weeks/2026-W52/recognize.webp",
+  "babyfaces": "assets/weeks/2026-W52/babyfaces.webp",
+  "panem": "assets/weeks/2026-W52/panem.webp",
+  "imwithyou": "assets/weeks/2026-W52/imwithyou.webp",
+  "wearing": "assets/weeks/2026-W52/wearing.webp",
+  "whosthat": "assets/weeks/2026-W52/whosthat.webp",
+  "wish": "assets/weeks/2026-W52/wish.webp",
+  "boomclap": "assets/weeks/2026-W52/boomclap.webp",
+  "huss": "assets/weeks/2026-W52/huss.webp",
+  "shoulder": "assets/weeks/2026-W52/shoulder.webp",
+  "mymoon": "assets/weeks/2026-W52/mymoon.webp",
+  "partying": "assets/weeks/2026-W52/partying.webp",
+  "rps": "assets/weeks/2026-W52/rps.webp",
+  "xmasdance": "assets/weeks/2026-W52/xmasdance.webp"
+ },
+ "cards": {
+  "doomsday": {
+   "n": "「Doomsday, you like that?」热情遇冷对口型",
+   "s": "Doomsday 热情遇冷"
+  },
+  "unicorn": {
+   "n": "「Unicorn toothpaste」发光嘴对口型",
+   "s": "Unicorn toothpaste"
+  },
+  "eyetrend": {
+   "n": "「Eye trend」眼神表演挑战",
+   "s": "眼神表演挑战"
+  },
+  "products17": {
+   "n": "「He has no idea I'm wearing 17 products」伪素颜化妆对口型",
+   "s": "17 products 伪素颜"
+  },
+  "theater": {
+   "n": "「Theater going insane」影院观众为你疯狂",
+   "s": "影院为你疯狂"
+  },
+  "recognize": {
+   "n": "「Tell me baby do you recognize me」前后对比变美图集",
+   "s": "你还认得出我吗"
+  },
+  "babyfaces": {
+   "n": "「Losing our baby faces together」一起长大蒙太奇",
+   "s": "一起长大蒙太奇"
+  },
+  "panem": {
+   "n": "「Panem today, Panem tomorrow, Panem forever」忠诚宣誓对口型",
+   "s": "Panem forever 对口型"
+  },
+  "imwithyou": {
+   "n": "Avril Lavigne「I'm With You」慢动作 MV 复刻",
+   "s": "I'm With You 慢动作"
+  },
+  "wearing": {
+   "n": "「Wearing vs Styling」穿搭对比",
+   "s": "Wearing vs Styling"
+  },
+  "whosthat": {
+   "n": "「Who's That?」关系软曝光",
+   "s": "Who's That 软曝光"
+  },
+  "wish": {
+   "n": "「I wish for…」Willow 愿望梗",
+   "s": "I wish for…"
+  },
+  "boomclap": {
+   "n": "「Boom Clap」礼花卡点",
+   "s": "Boom Clap 礼花"
+  },
+  "huss": {
+   "n": "「Huss Huss Huss」In This Town",
+   "s": "Huss Huss Huss"
+  },
+  "shoulder": {
+   "n": "肩扛镜自拍",
+   "s": "肩扛镜自拍"
+  },
+  "mymoon": {
+   "n": "「My Moon My Man」情侣蒙太奇",
+   "s": "My Moon My Man"
+  },
+  "partying": {
+   "n": "「While they're out partying btw」",
+   "s": "While they're partying"
+  },
+  "rps": {
+   "n": "石头剪刀布抢食挑战",
+   "s": "猜拳抢食"
+  },
+  "xmasdance": {
+   "n": "「Deck the Halls」圣诞睡衣双人舞",
+   "s": "圣诞睡衣双人舞"
+  }
+ }
+}
