@@ -1,0 +1,203 @@
+{
+ "id": "2026-W53",
+ "range": "2026-12-28 ~ 01-01",
+ "start": "2026-12-28",
+ "end": "2027-01-01",
+ "status": "本周更新中",
+ "patterns": [
+  {
+   "t": "本周新走红的是手势滤镜、三连情绪动画和年末节日格式",
+   "d": "新增 7 条：Gojo「Hollow Purple」手指滤镜，Virlo 滚动 7 日 285 位创作者，本周榜第一，12-21 @antdacat 2,010 万、12.4 万分享；「In my hood everybody got a baby but not me」214 位，12-21～12-22 三条不同账号 120 万～150 万；「What's your wish for 2027?」195 位，12-22 @darkchocolate974 160 万；「Harry, I think it's Christmas Eve」164 位，其中 12-24 一天 157 位；「Sunshine, moonlight…」卡点图集 121 位（上周 4 位），12-20 @kamal_khrr 120 万；「Lalala Pipipi」三连情绪 85 位（上周 1 位），12-20 @aiden.mcwilly 真人版 970 万、48.7 万分享；「It's not like Christmas at all」27 位，12-24 @cartsurfer 290 万",
+   "ex": [
+    "gojo",
+    "lalala",
+    "wish2027",
+    "hoodbaby"
+   ]
+  },
+  {
+   "t": "上周新增的格式多数已过峰值，但 Unicorn toothpaste 仍在涨",
+   "d": "Unicorn toothpaste 代表视频一周 850 万→1,000 万（+18%），12-15 跟拍 +57%，Virlo 滚动 7 日创作者 118→122，标 peaking。Doomsday 代表视频 150 万→188 万（+25%，镜像读数），但 Virlo 创作者 582→218（-63%），已标 fading。「Tell me baby do you recognize me」代表图集 +12.5%，Virlo 创作者 385→95（-75%）；眼神表演挑战代表视频 +5.4%，Virlo 创作者 201→46。影院为你疯狂被 Virlo 标 archived（0 位），代表视频只 +2.2%，移出；17 products 的代表视频已删除，移出",
+   "ex": [
+    "unicorn",
+    "doomsday",
+    "recognize",
+    "eyetrend"
+   ]
+  },
+  {
+   "t": "12 月初走红的三条，已有爆款继续加量，新创作者却在退场",
+   "d": "一起长大蒙太奇代表视频一周 330 万→390 万（+18%），12-08 跟拍 +62%，12-14 图集到 12-25 有 700 万，但 Virlo 创作者 274→121，转标 fading。「Panem forever」代表视频 1,000 万→1,240 万（+24%），Virlo 创作者 124→11，12-22 以后没有新发帖。Avril 慢动作版代表视频 +5.4%，12-14 品牌版 1,960 万→2,460 万（+26%），Virlo 创作者 166→89，转标 fading",
+   "ex": [
+    "babyfaces",
+    "panem",
+    "imwithyou"
+   ]
+  },
+  {
+   "t": "11 月的老格式出现回流：Boom Clap、肩扛镜、Who's That? 的新创作者回升",
+   "d": "Virlo 滚动 7 日创作者：Boom Clap 75→76，改标 rising，12-18 跟拍到 12-25 有 480 万，TrendRundown 12-25 称其为新年前夜的预热，但代表视频一周基本持平 8,314 万；肩扛镜 9→28，12-17 跟拍 870 万；「Who's That?」9→18。Wearing vs Styling 127→90，仍标 peaking，12-20 跟拍 260 万。My Moon My Man 100→68，转回 fading",
+   "ex": [
+    "boomclap",
+    "shoulder",
+    "whosthat",
+    "wearing"
+   ]
+  },
+  {
+   "t": "移出 5 条：两条已退潮的上周新格式，三条超过 6 周且已归档的 11 月格式",
+   "d": "17 products 代表视频已删除（TikTok 10204），Virlo 创作者 160→75；影院为你疯狂 Virlo 已 archived，代表视频 +2.2%。「While they're out partying」和猜拳抢食走红已约 7 周，Virlo 已 archived，滚动 7 日分别只有 4 位和 1 位创作者；圣诞睡衣双人舞走红已约 7.5 周，Virlo 已 archived，滚动 7 日 0 位",
+   "ex": [
+    "huss",
+    "wish"
+   ]
+  }
+ ],
+ "change": {
+  "up": [
+   [
+    "开期时仍在涨：Gojo「Hollow Purple」手指滤镜（Virlo 滚动 7 日 285 位创作者，本周榜第一）",
+    "gojo"
+   ],
+   [
+    "Unicorn toothpaste（代表视频一周 850 万→1,000 万，Virlo 标 peaking）",
+    "unicorn"
+   ],
+   [
+    "Boom Clap 礼花卡点（Virlo 改标 rising，临近新年）",
+    "boomclap"
+   ],
+   [
+    "肩扛镜（Virlo 创作者 9→28）、Who's That?（9→18）",
+    "shoulder"
+   ]
+  ],
+  "down": [
+   [
+    "开期时新发帖已回落：Doomsday（Virlo 创作者 582→218）",
+    "doomsday"
+   ],
+   [
+    "「Panem forever」（Virlo 创作者 124→11，12-22 以后没有新发帖）",
+    "panem"
+   ],
+   [
+    "一起长大蒙太奇（Virlo 创作者 274→121，转标 fading）",
+    "babyfaces"
+   ]
+  ],
+  "note": "开期沿用 W52 定稿（12-25）时的 21 条实时和读数。下周五复核：节日当天型的「Harry, I think it's Christmas Eve」和「It's not like Christmas at all」圣诞后是否退潮；Gojo 滤镜 12-24 每日发帖已从峰值回落；Sunshine boogie 图集 12-23 起回落；已标 fading 的 Doomsday、「Panem forever」、一起长大蒙太奇和 Avril 慢动作版。"
+ },
+ "log": [
+  "12-25 开期：沿用 W52 定稿时的 21 条实时条目。"
+ ],
+ "thumbs": {
+  "harryxmas": "assets/weeks/2026-W53/harryxmas.webp",
+  "notxmas": "assets/weeks/2026-W53/notxmas.webp",
+  "wish2027": "assets/weeks/2026-W53/wish2027.webp",
+  "gojo": "assets/weeks/2026-W53/gojo.webp",
+  "hoodbaby": "assets/weeks/2026-W53/hoodbaby.webp",
+  "sunshine": "assets/weeks/2026-W53/sunshine.webp",
+  "lalala": "assets/weeks/2026-W53/lalala.webp",
+  "doomsday": "assets/weeks/2026-W53/doomsday.webp",
+  "unicorn": "assets/weeks/2026-W53/unicorn.webp",
+  "eyetrend": "assets/weeks/2026-W53/eyetrend.webp",
+  "recognize": "assets/weeks/2026-W53/recognize.webp",
+  "babyfaces": "assets/weeks/2026-W53/babyfaces.webp",
+  "panem": "assets/weeks/2026-W53/panem.webp",
+  "imwithyou": "assets/weeks/2026-W53/imwithyou.webp",
+  "wearing": "assets/weeks/2026-W53/wearing.webp",
+  "whosthat": "assets/weeks/2026-W53/whosthat.webp",
+  "wish": "assets/weeks/2026-W53/wish.webp",
+  "boomclap": "assets/weeks/2026-W53/boomclap.webp",
+  "huss": "assets/weeks/2026-W53/huss.webp",
+  "shoulder": "assets/weeks/2026-W53/shoulder.webp",
+  "mymoon": "assets/weeks/2026-W53/mymoon.webp"
+ },
+ "cards": {
+  "harryxmas": {
+   "n": "「Harry, I think it's Christmas Eve」圣诞前夜对口型",
+   "s": "Harry 圣诞前夜"
+  },
+  "notxmas": {
+   "n": "「It's not like Christmas at all」没有节日气氛对口型",
+   "s": "没有节日气氛"
+  },
+  "wish2027": {
+   "n": "「What's your wish for 2027?」新年愿望转场",
+   "s": "2027 愿望转场"
+  },
+  "gojo": {
+   "n": "Gojo「Hollow Purple」手指滤镜",
+   "s": "Gojo 手指滤镜"
+  },
+  "hoodbaby": {
+   "n": "「In my hood everybody got a baby but not me」无娃宣言对口型",
+   "s": "In my hood 无娃宣言"
+  },
+  "sunshine": {
+   "n": "「Sunshine, moonlight, good times, boogie」卡点图集",
+   "s": "Sunshine boogie 图集"
+  },
+  "lalala": {
+   "n": "「Lalala Pipipi」三连情绪动画 / 真人模仿",
+   "s": "Lalala Pipipi"
+  },
+  "doomsday": {
+   "n": "「Doomsday, you like that?」热情遇冷对口型",
+   "s": "Doomsday 热情遇冷"
+  },
+  "unicorn": {
+   "n": "「Unicorn toothpaste」发光嘴对口型",
+   "s": "Unicorn toothpaste"
+  },
+  "eyetrend": {
+   "n": "「Eye trend」眼神表演挑战",
+   "s": "眼神表演挑战"
+  },
+  "recognize": {
+   "n": "「Tell me baby do you recognize me」前后对比变美图集",
+   "s": "你还认得出我吗"
+  },
+  "babyfaces": {
+   "n": "「Losing our baby faces together」一起长大蒙太奇",
+   "s": "一起长大蒙太奇"
+  },
+  "panem": {
+   "n": "「Panem today, Panem tomorrow, Panem forever」忠诚宣誓对口型",
+   "s": "Panem forever 对口型"
+  },
+  "imwithyou": {
+   "n": "Avril Lavigne「I'm With You」慢动作 MV 复刻",
+   "s": "I'm With You 慢动作"
+  },
+  "wearing": {
+   "n": "「Wearing vs Styling」穿搭对比",
+   "s": "Wearing vs Styling"
+  },
+  "whosthat": {
+   "n": "「Who's That?」关系软曝光",
+   "s": "Who's That 软曝光"
+  },
+  "wish": {
+   "n": "「I wish for…」Willow 愿望梗",
+   "s": "I wish for…"
+  },
+  "boomclap": {
+   "n": "「Boom Clap」礼花卡点",
+   "s": "Boom Clap 礼花"
+  },
+  "huss": {
+   "n": "「Huss Huss Huss」In This Town",
+   "s": "Huss Huss Huss"
+  },
+  "shoulder": {
+   "n": "肩扛镜自拍",
+   "s": "肩扛镜自拍"
+  },
+  "mymoon": {
+   "n": "「My Moon My Man」情侣蒙太奇",
+   "s": "My Moon My Man"
+  }
+ }
+}
